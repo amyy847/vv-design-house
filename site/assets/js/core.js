@@ -116,9 +116,12 @@ function initHeader() {
       header.classList.toggle('is-light', theme === 'light');
     }
     header.classList.toggle('is-top', y < window.innerHeight * 0.6);
-    // Hide while scrolling down, show again when scrolling up.
-    if (y > lastY + 4 && y > window.innerHeight * 0.5) header.classList.add('is-hidden');
-    else if (y < lastY - 4 || y < 40) header.classList.remove('is-hidden');
+    // Hide as soon as scrolling down starts (so it never sits over the text), show again when scrolling up
+    // or back at the very top.
+    const dy = y - lastY;
+    if (y <= 8) header.classList.remove('is-hidden');
+    else if (dy > 2) header.classList.add('is-hidden');
+    else if (dy < -2) header.classList.remove('is-hidden');
     lastY = y;
   };
   let settle;

@@ -33,22 +33,22 @@
 /* The photo is tall, so on a wide screen only a band of it shows. This band is the framing chosen with the
    client: the edge of the window at the top, the lounger in the middle and the top of the pool below. */
 .hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 63%; }
-/* A soft shade along the very top so the white menu reads over the pale wall. */
+/* A soft shade along the top so the white logo and menu read over the pale wall. */
 .hero__media::after {
   content: "";
   position: absolute;
   inset: 0 0 auto 0;
-  height: 20%;
+  height: 42%;
   pointer-events: none;
   background: linear-gradient(180deg, rgba(20, 18, 15, 0.38), rgba(20, 18, 15, 0));
 }
 .hero__logo {
   position: relative;
   align-self: start;
-  width: clamp(150px, 15vw, 250px);
+  width: clamp(130px, 13vw, 215px);
   margin-top: clamp(110px, 17vh, 200px);
   margin-left: clamp(0px, 3vw, 64px);
-  color: #111;
+  color: #fff;
 }
 /* A soft shade along the bottom so the small labels read over the loungers and floor. */
 .hero::after {
@@ -91,7 +91,7 @@
   60%, 100% { transform: translateY(100%); }
 }
 @media (max-width: 640px) {
-  .hero__logo { width: min(42vw, 170px); margin-top: 92px; margin-left: 0; }
+  .hero__logo { width: min(38vw, 150px); margin-top: 92px; margin-left: 0; }
   .hero__place { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
