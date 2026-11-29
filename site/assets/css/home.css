@@ -30,14 +30,23 @@
   background: var(--cream-2);
 }
 .hero__media { position: absolute; inset: 0; }
-.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 46%; }
+.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+/* A soft shade along the top so the white logo and menu read over the pale wall. */
+.hero__media::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 55%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(20, 18, 15, 0.38), rgba(20, 18, 15, 0));
+}
 .hero__logo {
   position: relative;
   align-self: start;
-  width: clamp(240px, 28vw, 480px);
+  width: clamp(150px, 15vw, 250px);
   margin-top: clamp(110px, 17vh, 200px);
   margin-right: clamp(0px, 3vw, 64px);
-  color: var(--ink);
+  color: #fff;
 }
 /* A soft shade along the bottom so the small labels read over the loungers and floor. */
 .hero::after {
@@ -81,7 +90,7 @@
 }
 @media (max-width: 640px) {
   .hero { align-items: end; justify-items: center; padding-bottom: 110px; }
-  .hero__logo { align-self: end; width: min(78vw, 340px); margin: 0; }
+  .hero__logo { align-self: end; width: min(48vw, 210px); margin: 0; }
   .hero__place { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
