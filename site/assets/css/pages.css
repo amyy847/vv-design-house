@@ -7,8 +7,10 @@
   padding-top: calc(var(--header-h) + clamp(56px, 9vw, 140px));
   padding-bottom: clamp(40px, 6vw, 88px);
 }
-.page-title { font-size: clamp(56px, 10vw, 168px); line-height: 0.92; letter-spacing: -0.025em; margin-top: 18px; }
+.page-title { font-size: clamp(38px, 6vw, 96px); line-height: 0.92; letter-spacing: -0.025em; margin-top: 18px; }
 .page-title em { font-style: italic; }
+/* "Explore the possibilities" is a longer line than the other page titles, so it is set smaller. */
+.page-contact .page-title { font-size: clamp(30px, 4vw, 64px); }
 .page-head__row {
   display: flex;
   justify-content: space-between;
@@ -30,7 +32,7 @@
 .prow:last-child { border-bottom: 1px solid var(--line); }
 .prow__info { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .prow__index { color: var(--ink-2); }
-.prow__title { font-size: clamp(40px, 4.4vw, 76px); line-height: 0.98; }
+.prow__title { font-size: clamp(30px, 3vw, 52px); line-height: 0.98; }
 .prow__title a { transition: opacity 0.4s; }
 .prow__title a:hover { opacity: 0.6; }
 .prow__tagline { font-family: var(--serif); font-style: italic; font-size: 22px; line-height: 1.3; color: var(--ink-2); }
@@ -108,7 +110,7 @@
 }
 .phero__kicker { color: var(--ink-2); }
 .phero__kicker a:hover { color: var(--ink); }
-.phero__title { margin-top: 22px; font-size: clamp(56px, 11.5vw, 196px); line-height: 0.9; letter-spacing: -0.025em; }
+.phero__title { margin-top: 22px; font-size: clamp(40px, 6.5vw, 112px); line-height: 0.9; letter-spacing: -0.025em; }
 .phero__row {
   display: grid;
   grid-template-columns: 1fr auto;

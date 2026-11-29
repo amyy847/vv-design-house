@@ -30,33 +30,9 @@
   background: var(--cream-2);
 }
 .hero__media { position: absolute; inset: 0; }
-/* The photo is tall. On a wide screen it keeps the same framing as on a laptop window (about 1.13 : 1, the
-   lounger, pool and window all in view) instead of zooming into a strip of it; the space either side is
-   filled with a soft blur of the same photo. On narrower screens it simply fills the screen. */
-.hero__media::before {
-  content: "";
-  position: absolute;
-  inset: -60px;
-  background: url(/assets/img/site/hero-sm.webp) 50% 80% / cover;
-  filter: blur(30px) brightness(0.85) saturate(1.1);
-}
-.hero__media img {
-  position: absolute;
-  inset: 0;
-  margin: auto;
-  width: auto;
-  height: 100%;
-  max-width: 100%;
-  aspect-ratio: 113 / 100;
-  object-fit: cover;
-  object-position: 50% 80%;
-}
-@media (min-aspect-ratio: 113/100) {
-  .hero__media img {
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  }
-}
+/* The photo is tall, so on a wide screen only a band of it shows. This band is the framing chosen with the
+   client: the edge of the window at the top, the lounger in the middle and the top of the pool below. */
+.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 63%; }
 /* A soft shade along the top so the white logo and menu read over the pale wall. */
 .hero__media::after {
   content: "";
@@ -227,7 +203,7 @@
   list-style: none;
   margin: clamp(56px, 8vw, 110px) 0 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: clamp(10px, 1.2vw, 18px);
 }
 .stat {
@@ -276,13 +252,13 @@
 .founder__facts dd { margin: 0; font-family: var(--serif); font-size: 18px; }
 
 @media (max-width: 960px) {
-  .stats { grid-template-columns: repeat(2, 1fr); }
   .about__intro { grid-template-columns: 1fr; }
   .founder { grid-template-columns: 1fr 1fr; }
   .founder__portrait { aspect-ratio: auto; }
 }
 @media (max-width: 600px) {
   .founder { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; }
   .founder__portrait { aspect-ratio: 4 / 5; }
   .stat { min-height: 150px; }
 }
