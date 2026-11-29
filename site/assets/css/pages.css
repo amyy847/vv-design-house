@@ -416,7 +416,6 @@
 }
 .contact__info .label { margin-bottom: 8px; color: var(--ink-3); }
 .contact__big { font-family: var(--serif); font-size: clamp(24px, 2vw, 32px); line-height: 1.2; overflow-wrap: anywhere; }
-.contact__studios { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 
 /* The contact page has no "Start with a conversation" section above the footer. */
 .site-footer--short { padding-top: 0; }

@@ -104,45 +104,29 @@ function playIntro() {
   window.scrollTo(0, 0);
   gsap.set(['.site-header', heroLogo, '.hero__foot'], { opacity: 0 });
 
-  // The logo stays on screen throughout: the hero photo opens up behind it, then the logo
-  // glides into its place in the hero, so it never disappears and reappears.
+  // A soft white screen with the logo, which then fades away to show the photo behind it.
   const logo = $('.intro__logo', intro);
-  const reveal = document.createElement('div');
-  reveal.className = 'intro__reveal';
-  reveal.innerHTML = `<img src="${heroImg.currentSrc || heroImg.src}" alt="">`;
-  intro.prepend(reveal);
-
-  const ready = Promise.all([document.fonts?.ready, heroImg.decode().catch(() => {})]);
+  const ready = Promise.all([
+    document.fonts?.ready,
+    heroImg.decode().catch(() => {}),
+    $('.intro__bg', intro)?.decode().catch(() => {}),
+  ]);
   const timeout = new Promise((r) => setTimeout(r, 2500));
 
   return Promise.race([ready, timeout]).then(() => new Promise((resolve) => {
-    const from = logo.getBoundingClientRect();
-    const to = $('.logo', heroLogo).getBoundingClientRect();
-    const glide = {
-      x: to.left + to.width / 2 - (from.left + from.width / 2),
-      y: to.top + to.height / 2 - (from.top + from.height / 2),
-      scale: to.width / from.width,
-    };
-
     gsap.timeline({
       onComplete: () => {
-        gsap.set(heroLogo, { opacity: 1 });
         intro.remove();
         lenis.start();
-        fadeIn(['.hero__foot']);
         resolve();
       },
     })
-      // The logo appears softly on a plain cream screen.
       .fromTo(logo, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 1.2, ease: 'power2.out' })
-      // A thin slit of the hero photo opens behind it and widens into a small window…
-      // (Every stage names its start explicitly: browsers shorten symmetric inset() values, which
-      // would make GSAP pair up the wrong numbers and push the window off-centre.)
-      .fromTo(reveal, { clipPath: 'inset(36% 50% 36% 50%)' }, { clipPath: 'inset(36% 49.85% 36% 49.85%)', duration: 0.3, ease: 'power1.out' }, '+=0.4')
-      .fromTo(reveal, { clipPath: 'inset(36% 49.85% 36% 49.85%)' }, { clipPath: 'inset(36% 38% 36% 38%)', duration: 0.9, ease: 'power2.inOut', immediateRender: false })
-      // …then fills the screen while the logo glides to its place in the hero.
-      .fromTo(reveal, { clipPath: 'inset(36% 38% 36% 38%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'power3.inOut', immediateRender: false }, '+=0.2')
-      .to(logo, { ...glide, duration: 1.3, ease: 'power3.inOut' }, '<');
+      // Screen and logo fade into the hero photo, which settles in very slightly as it appears.
+      .to(intro, { opacity: 0, duration: 1.8, ease: 'power1.inOut' }, '+=0.9')
+      .fromTo(heroImg, { scale: 1.06 }, { scale: 1, duration: 2.6, ease: 'power2.out', clearProps: 'transform' }, '<')
+      // The hero's own logo and the header arrive as the screen clears.
+      .add(() => fadeIn([heroLogo, '.hero__foot']), '>-0.7');
   }));
 }
 

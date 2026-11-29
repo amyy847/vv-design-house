@@ -27,10 +27,10 @@ HEIC photos from iPhones need converting to JPG first.
   Any empty field (year, city, area, brief…) is simply left out of the page.
 - Cover photo: `"cover": "02"` makes photo `02` lead its project (home card, project list, project page).
   Without it, the first photo in `photos-src/<slug>/` is the cover.
-- Project page layouts: projects with `chapters` follow their PDF (Soleil and Lumière are the two styles).
-  Add `"layout": "photos"` to a project for the third style: photos only, no text, in a repeating rhythm
-  (Hacienda White uses it). Remove the line to go back to its chapters.
-  The fourth style is `"layout": "gallery"`: the same photos-only wall, but inset from the screen edges with a gap around every photo (Creek Town uses it).
+- Project page layouts: every project follows the Soleil style, built from its `chapters` (see below): text beside
+  staggered photos, a large feature photo, full-width photos, a four-photo grid, a quote panel and a dark closing band.
+  Two photo-only styles are also available if a project should have no words: `"layout": "photos"` (a seamless wall)
+  and `"layout": "gallery"` (the same wall with gaps around each photo). Add the line to a project to use it.
 - Contact form (`site/contact.html`): it opens the visitor's own email app with the enquiry filled in,
   addressed to the email shown on the page, so it works on any host. To collect enquiries on Netlify
   instead, add `name="contact" data-netlify="true"` to the `<form>` and remove its submit handler in
@@ -45,7 +45,7 @@ HEIC photos from iPhones need converting to JPG first.
   evenly cropped photos), `grid` (four photos), `full` (one full-width photo), `quote` (a photo beside a panel,
   using `quote` for the words), `dark` (a small and a large photo on a dark band).
   Add `"align": "right"` to mirror a `collage`, `feature` or `quote`.
-- Email and Instagram: search for `hello@vvdesignhouse.com` and `instagram.com` in the HTML files.
+- Email and Instagram: search for `contact@vanessavictor.com` and `instagram.com` in the HTML files.
 - Logo: the `<symbol id="logo">` at the top of each HTML page.
 - Footer sketch: replace `site/assets/img/sketch.svg` with a scan of her sketch (PNG/JPG on white paper is fine;
   it is blended onto the cream background).

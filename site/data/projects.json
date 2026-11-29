@@ -391,8 +391,7 @@
       "hidden": true,
       "chapters": [
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "full",
           "title": "Blending sculptural design with nature",
           "images": [
             "02"
@@ -418,7 +417,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "images": [
             "07",
@@ -427,7 +426,7 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
           "images": [
             "10",
             "11",
@@ -435,7 +434,8 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
+          "align": "right",
           "title": "Warm timber. Soft stone. Seamless transitions.",
           "images": [
             "13",
@@ -444,7 +444,7 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "collage",
           "title": "Defined by lines",
           "images": [
             "16",
@@ -702,7 +702,6 @@
       "title": "Hacienda White",
       "color": "#cac0ad",
       "tagline": "A quiet balance of texture, light and proportion",
-      "layout": "photos",
       "cover": "02",
       "summary": "Oak, soft curves and filtered light in muted, warm tones.",
       "spaces": [
@@ -738,14 +737,14 @@
       "chapters": [
         {
           "layout": "feature",
-          "align": "right",
           "images": [
-            "02",
+            "01",
             "03"
           ]
         },
         {
-          "layout": "row",
+          "layout": "collage",
+          "align": "right",
           "images": [
             "04",
             "05",
@@ -753,7 +752,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "title": "Oak and soft curves",
           "text": [
             "Arched niches, natural textures."
@@ -784,22 +783,23 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
+          "align": "right",
           "images": [
             "16",
             "17"
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
           "images": [
             "18",
             "19"
           ]
         },
         {
-          "layout": "row",
-          "narrow": true,
+          "layout": "feature",
+          "align": "right",
           "images": [
             "20",
             "21"
@@ -807,7 +807,6 @@
         },
         {
           "layout": "feature",
-          "align": "right",
           "title": "A bedroom suite with its own vanity",
           "images": [
             "22",
@@ -816,7 +815,7 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "grid",
           "images": [
             "25",
             "26",
@@ -825,14 +824,15 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
+          "align": "right",
           "images": [
             "29",
             "30"
           ]
         },
         {
-          "layout": "row",
+          "layout": "collage",
           "title": "Contrasting tiles",
           "images": [
             "31",
@@ -841,7 +841,8 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
+          "align": "right",
           "title": "A softer perspective",
           "text": [
             "A headboard framed by rich wood panelling and muted sage accents."
@@ -853,7 +854,6 @@
         },
         {
           "layout": "collage",
-          "align": "right",
           "title": "Designed for shared stays",
           "images": [
             "36",
@@ -863,7 +863,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "full",
           "title": "Deep blue tiles",
           "images": [
             "40"
@@ -876,7 +876,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "title": "An open terrace",
           "text": [
@@ -888,7 +888,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "full",
           "title": "A shaded pavilion",
           "text": [
             "Opening onto the garden."
@@ -1061,7 +1061,7 @@
       ],
       "chapters": [
         {
-          "layout": "feature",
+          "layout": "collage",
           "title": "Bringing luxury and relaxation together on the water",
           "images": [
             "02",
@@ -1083,7 +1083,7 @@
           ]
         },
         {
-          "layout": "tiles",
+          "layout": "collage",
           "title": "The dining area",
           "text": [
             "Timeless elegance, where sophisticated design meets effortless comfort. Warm, ambient lighting casts a soft glow over the space, highlighting the rich textures of the custom-crafted furniture and luxurious finishes."
@@ -1099,6 +1099,7 @@
         },
         {
           "layout": "collage",
+          "align": "right",
           "title": "Junior suite & cabin",
           "text": [
             "An exquisite bedroom that offers a sanctuary of refined luxury. With its soft, ocean-inspired colour palette and elegant design, the space is an oasis of comfort and sophistication."
@@ -1111,8 +1112,7 @@
           ]
         },
         {
-          "layout": "collage",
-          "align": "right",
+          "layout": "feature",
           "title": "The Lumière Suite",
           "text": [
             "Dine with a view."
@@ -1124,7 +1124,8 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
+          "align": "right",
           "images": [
             "21",
             "22"
@@ -1141,7 +1142,7 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "dark",
           "images": [
             "24",
             "25"
@@ -1256,7 +1257,7 @@
       ],
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "A project that combines nature with sophistication",
           "images": [
             "02",
@@ -1265,7 +1266,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "title": "Natural sophistication",
           "text": [
@@ -1286,14 +1287,15 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
+          "align": "right",
           "images": [
             "10",
             "11"
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
           "images": [
             "12",
             "13"
@@ -1367,11 +1369,10 @@
       "title": "Creek Town",
       "color": "#ddd3c4",
       "tagline": "Layered with character",
-      "layout": "gallery",
       "summary": "Timeless details with a modern aesthetic.",
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Layered with character",
           "text": [
             "Timeless details. Modern aesthetic."
@@ -1518,8 +1519,7 @@
           ]
         },
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "full",
           "title": "Elegant view",
           "text": [
             "Large panoramic windows fill the rooms with natural light and offer uninterrupted views."
@@ -1530,6 +1530,7 @@
         },
         {
           "layout": "feature",
+          "align": "right",
           "title": "Contemporary aesthetic",
           "text": [
             "A blend of natural textures, soft fabrics and refined gold accents that create a calm and luxurious space."
@@ -1541,7 +1542,7 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "collage",
           "title": "Private retreat",
           "text": [
             "Thoughtfully designed details extend through the sleeping and bathing spaces, balancing functionality with a warm, refined aesthetic."
@@ -1552,7 +1553,8 @@
           ]
         },
         {
-          "layout": "row",
+          "layout": "feature",
+          "align": "right",
           "title": "Spa & wellness",
           "text": [
             "Spaces flow seamlessly from tranquil spa areas to elegant lounges, offering guests a journey of comfort, rejuvenation and mindful living. From spa treatments and wellness experiences to peaceful relaxation areas and fitness spaces, every detail is designed to create a holistic onboard experience focused on wellbeing, comfort and understated elegance."
@@ -1644,7 +1646,7 @@
       "quote": "Glass, stone & brass.",
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Sun-soaked, relaxed living",
           "images": [
             "02",
@@ -1653,7 +1655,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "title": "A layered dialogue of colour, texture and pattern",
           "images": [
@@ -1670,7 +1672,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "title": "Marble richness",
           "text": [
@@ -1819,7 +1821,7 @@
       ],
       "chapters": [
         {
-          "layout": "feature",
+          "layout": "collage",
           "title": "Elegant greeting",
           "text": [
             "Warm, woody tones and a comfortable lounge."
@@ -1830,7 +1832,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "title": "Graceful welcome",
           "text": [
@@ -1857,7 +1859,7 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
           "title": "Bedrooms",
           "text": [

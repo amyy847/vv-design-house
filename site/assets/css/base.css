@@ -185,8 +185,8 @@ html.lenis, html.lenis body { height: auto; }
 }
 .footer__cta { display: grid; justify-items: center; gap: 28px; text-align: center; }
 .footer__title {
-  font-size: clamp(48px, 9vw, 150px);
-  line-height: 0.95;
+  font-size: clamp(30px, 4.6vw, 72px);
+  line-height: 1;
 }
 .footer__title em { font-style: italic; }
 .footer__cta .btn { margin-top: 12px; }
@@ -204,8 +204,6 @@ html.lenis, html.lenis body { height: auto; }
 .footer__brand { display: grid; justify-items: center; gap: 18px; text-align: center; }
 .footer__brand .logo { width: 210px; }
 .footer__brand small { font-size: 12px; color: var(--ink-2); }
-.footer__place { justify-self: end; text-align: right; display: grid; gap: 8px; }
-.footer__place p:last-child { font-family: var(--serif); font-size: 20px; line-height: 1.35; }
 
 .footer__bottom {
   display: flex;
