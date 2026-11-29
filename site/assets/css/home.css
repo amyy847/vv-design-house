@@ -30,7 +30,33 @@
   background: var(--cream-2);
 }
 .hero__media { position: absolute; inset: 0; }
-.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+/* The photo is tall. On a wide screen it keeps the same framing as on a laptop window (about 1.13 : 1, the
+   lounger, pool and window all in view) instead of zooming into a strip of it; the space either side is
+   filled with a soft blur of the same photo. On narrower screens it simply fills the screen. */
+.hero__media::before {
+  content: "";
+  position: absolute;
+  inset: -60px;
+  background: url(/assets/img/site/hero-sm.webp) 50% 80% / cover;
+  filter: blur(30px) brightness(0.85) saturate(1.1);
+}
+.hero__media img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 113 / 100;
+  object-fit: cover;
+  object-position: 50% 80%;
+}
+@media (min-aspect-ratio: 113/100) {
+  .hero__media img {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+}
 /* A soft shade along the top so the white logo and menu read over the pale wall. */
 .hero__media::after {
   content: "";
