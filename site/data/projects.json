@@ -1405,6 +1405,7 @@
       "title": "Al Batros Dahabeya",
       "category": "Hospitality",
       "tagline": "A sanctuary at sea",
+      "cover": "12",
       "year": "",
       "city": "",
       "country": "",
@@ -1490,8 +1491,8 @@
         },
         {
           "file": "12",
-          "w": 990,
-          "h": 668
+          "w": 1086,
+          "h": 726
         },
         {
           "file": "13",
@@ -1553,14 +1554,12 @@
           ]
         },
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "dark",
           "title": "Spa & wellness",
           "text": [
             "Spaces flow seamlessly from tranquil spa areas to elegant lounges, offering guests a journey of comfort, rejuvenation and mindful living. From spa treatments and wellness experiences to peaceful relaxation areas and fitness spaces, every detail is designed to create a holistic onboard experience focused on wellbeing, comfort and understated elegance."
           ],
           "images": [
-            "12",
             "13",
             "14"
           ]
@@ -1697,6 +1696,7 @@
       "title": "Osiria Dahbeya",
       "category": "Hospitality",
       "tagline": "A cultural experience",
+      "cover": "18",
       "year": "",
       "city": "",
       "country": "",
@@ -1817,16 +1817,22 @@
           "file": "17",
           "w": 2000,
           "h": 1176
+        },
+        {
+          "file": "18",
+          "w": 1372,
+          "h": 1523
         }
       ],
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Elegant greeting",
           "text": [
             "Warm, woody tones and a comfortable lounge."
           ],
           "images": [
+            "01",
             "02",
             "03"
           ]
@@ -1890,6 +1896,594 @@
           ],
           "images": [
             "17"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seasense",
+      "title": "Seasense",
+      "category": "Hospitality",
+      "tagline": "A serene oasis",
+      "year": "",
+      "city": "",
+      "country": "Mauritius",
+      "area": "",
+      "color": "#ccc4b8",
+      "summary": "A five-star hotel in Mauritius where luxury and natural beauty blend, between turquoise lagoons and golden beaches.",
+      "brief": "Set against the stunning backdrop of turquoise lagoons and golden sandy beaches, this five-star hotel in Mauritius offers a world-class retreat where luxury and natural beauty seamlessly blend.",
+      "concept": "A seamless connection between interior comfort and open-air living, where natural light, fresh air and elegant design come together effortlessly.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "02",
+          "w": 1497,
+          "h": 841
+        },
+        {
+          "file": "03",
+          "w": 1503,
+          "h": 844
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 1333
+        },
+        {
+          "file": "05",
+          "w": 1213,
+          "h": 809
+        },
+        {
+          "file": "06",
+          "w": 1335,
+          "h": 891
+        },
+        {
+          "file": "07",
+          "w": 1340,
+          "h": 894
+        },
+        {
+          "file": "08",
+          "w": 1780,
+          "h": 1187
+        },
+        {
+          "file": "09",
+          "w": 1248,
+          "h": 832
+        },
+        {
+          "file": "10",
+          "w": 1253,
+          "h": 835
+        },
+        {
+          "file": "11",
+          "w": 1219,
+          "h": 813
+        },
+        {
+          "file": "12",
+          "w": 1773,
+          "h": 1108
+        },
+        {
+          "file": "13",
+          "w": 903,
+          "h": 897
+        },
+        {
+          "file": "14",
+          "w": 1269,
+          "h": 1904
+        },
+        {
+          "file": "15",
+          "w": 1318,
+          "h": 879
+        },
+        {
+          "file": "16",
+          "w": 1243,
+          "h": 829
+        },
+        {
+          "file": "17",
+          "w": 2000,
+          "h": 1250
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "collage",
+          "text": [
+            "Set against the stunning backdrop of turquoise lagoons and golden sandy beaches, this five-star hotel in Mauritius offers a world-class retreat where luxury and natural beauty seamlessly blend."
+          ],
+          "images": [
+            "02",
+            "03"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
+            "04"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "title": "Indoor-outdoor charm",
+          "text": [
+            "A seamless connection between interior comfort and open-air living, where natural light, fresh air and elegant design come together effortlessly."
+          ],
+          "images": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Presidential suite",
+          "text": [
+            "The ultimate expression of luxury living, featuring spacious interiors and thoughtfully curated details for an elevated experience."
+          ],
+          "images": [
+            "08",
+            "09",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "images": [
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "layout": "collage",
+          "text": [
+            "A restaurant that features light and natural decor with ocean views and a relaxed atmosphere. Designed to mimic the soft waves and warm breeze, created for a serene experience."
+          ],
+          "images": [
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seapoint",
+      "title": "Seapoint",
+      "category": "Hospitality",
+      "tagline": "Seaside retreat",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#bfb99e",
+      "summary": "A boutique seaside hotel designed with modern elegance and sustainability in mind.",
+      "brief": "Nestled along the breathtaking coastline, this boutique hotel is designed with modern elegance and sustainability in mind.",
+      "concept": "Elegant suites designed to capture expansive ocean views, where refined interiors, soft textures and natural light create a calm and luxurious retreat.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 1024,
+          "h": 545
+        },
+        {
+          "file": "02",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "03",
+          "w": 1344,
+          "h": 756
+        },
+        {
+          "file": "04",
+          "w": 1344,
+          "h": 756
+        },
+        {
+          "file": "05",
+          "w": 1024,
+          "h": 682
+        },
+        {
+          "file": "06",
+          "w": 1024,
+          "h": 682
+        },
+        {
+          "file": "07",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "08",
+          "w": 1335,
+          "h": 2000
+        },
+        {
+          "file": "09",
+          "w": 1550,
+          "h": 1032
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "full",
+          "text": [
+            "Featuring spacious rooms with stunning ocean views, world-class amenities, and direct access to pristine beaches."
+          ],
+          "images": [
+            "02"
+          ]
+        },
+        {
+          "layout": "collage",
+          "text": [
+            "Nestled along the breathtaking coastline, this boutique hotel is designed with modern elegance and sustainability in mind."
+          ],
+          "images": [
+            "03",
+            "04"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "Ocean-view suites",
+          "text": [
+            "Elegant suites designed to capture expansive ocean views, where refined interiors, soft textures and natural light create a calm and luxurious retreat."
+          ],
+          "images": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
+            "07"
+          ]
+        },
+        {
+          "layout": "dark",
+          "text": [
+            "A hotel offering a comprehensive range of premium services and amenities, carefully designed to elevate every aspect of one’s stay.",
+            "A variety of exciting activities awaits to make one’s stay memorable. This boutique hotel features nature trails, cozy lounge areas as well as spa services."
+          ],
+          "images": [
+            "08",
+            "09"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ramses-nile-cruise",
+      "title": "Ramses Nile Cruise",
+      "category": "Hospitality",
+      "tagline": "A timeless journey on the Nile",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#c3b9af",
+      "summary": "Warm materials and refined details along the Nile, from the reception to the spa.",
+      "brief": "The reception sets the tone for the journey, combining warm materials, refined details, and an inviting atmosphere to create a memorable first impression.",
+      "concept": "Warm tones, elegant materials and soft lighting, with thoughtful details that enhance the journey.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1335
+        },
+        {
+          "file": "02",
+          "w": 1750,
+          "h": 1168
+        },
+        {
+          "file": "03",
+          "w": 1000,
+          "h": 668
+        },
+        {
+          "file": "04",
+          "w": 750,
+          "h": 501
+        },
+        {
+          "file": "05",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "06",
+          "w": 1908,
+          "h": 1334
+        },
+        {
+          "file": "07",
+          "w": 1500,
+          "h": 1001
+        },
+        {
+          "file": "08",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "09",
+          "w": 1250,
+          "h": 1563
+        },
+        {
+          "file": "10",
+          "w": 1250,
+          "h": 1563
+        },
+        {
+          "file": "11",
+          "w": 1500,
+          "h": 1500
+        },
+        {
+          "file": "12",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "file": "13",
+          "w": 1250,
+          "h": 834
+        },
+        {
+          "file": "14",
+          "w": 1000,
+          "h": 668
+        },
+        {
+          "file": "15",
+          "w": 1000,
+          "h": 668
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "feature",
+          "title": "A graceful welcome",
+          "text": [
+            "The reception sets the tone for the journey, combining warm materials, refined details, and an inviting atmosphere to create a memorable first impression."
+          ],
+          "images": [
+            "02",
+            "03",
+            "04"
+          ]
+        },
+        {
+          "layout": "full",
+          "text": [
+            "A refined dining space where elegant interiors and a warm ambiance come together to complement the journey along the Nile."
+          ],
+          "images": [
+            "05"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "images": [
+            "06",
+            "07"
+          ]
+        },
+        {
+          "layout": "full",
+          "title": "Elegance in every passage",
+          "text": [
+            "Refined corridors designed to create a seamless flow throughout the cruise, where warm materials, soft lighting, and thoughtful details enhance the journey."
+          ],
+          "images": [
+            "08"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Refined essentials",
+          "text": [
+            "A sophisticated public space where functionality meets elegance, with refined finishes and carefully considered details creating a polished experience."
+          ],
+          "images": [
+            "09",
+            "10"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "Quiet sophistication",
+          "text": [
+            "A balanced interior that blends practicality with refined design, using warm tones and elegant materials."
+          ],
+          "images": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "layout": "feature",
+          "text": [
+            "A tranquil space designed for restoration and rejuvenation, where wellness, comfort, and refined details come together to create a calm escape."
+          ],
+          "images": [
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "granada-cruise",
+      "title": "Granada Cruise",
+      "category": "Hospitality",
+      "tagline": "Indulgent escape",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#c8bcb0",
+      "summary": "A calm, earthy cruise interior with sea views, from the reception to the sundeck.",
+      "brief": "A warm, refined design to welcome guests with effortless elegance.",
+      "concept": "Earthy tones were thoughtfully added to create a grounded, naturally refined ambiance.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1176
+        },
+        {
+          "file": "02",
+          "w": 1200,
+          "h": 706
+        },
+        {
+          "file": "03",
+          "w": 1200,
+          "h": 706
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 817
+        },
+        {
+          "file": "05",
+          "w": 1500,
+          "h": 638
+        },
+        {
+          "file": "06",
+          "w": 1000,
+          "h": 1000
+        },
+        {
+          "file": "07",
+          "w": 1750,
+          "h": 1074
+        },
+        {
+          "file": "08",
+          "w": 859,
+          "h": 645
+        },
+        {
+          "file": "09",
+          "w": 798,
+          "h": 491
+        },
+        {
+          "file": "10",
+          "w": 2000,
+          "h": 1112
+        },
+        {
+          "file": "11",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "12",
+          "w": 1380,
+          "h": 921
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "collage",
+          "title": "Graceful arrival",
+          "text": [
+            "Reception extending the welcome you truly deserve.",
+            "A warm, refined design to welcome guests with effortless elegance."
+          ],
+          "images": [
+            "02",
+            "03"
+          ]
+        },
+        {
+          "layout": "full",
+          "text": [
+            "Earthy tones were thoughtfully added to create a grounded, naturally refined ambiance within the lobby."
+          ],
+          "images": [
+            "04"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "Lounge with a view",
+          "text": [
+            "An elegant lounge space designed for relaxation while enjoying uninterrupted sea views."
+          ],
+          "images": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Serene retreats",
+          "text": [
+            "Calm, elegant rooms designed for rest and comfort."
+          ],
+          "images": [
+            "07",
+            "08",
+            "09"
+          ]
+        },
+        {
+          "layout": "full",
+          "text": [
+            "A cozy restaurant offering a warm, intimate setting paired with thoughtfully crafted cuisine for a relaxed dining experience."
+          ],
+          "images": [
+            "10"
+          ]
+        },
+        {
+          "layout": "dark",
+          "text": [
+            "A thoughtfully designed sundeck offering open views, relaxed seating, and a serene atmosphere for leisure and escape."
+          ],
+          "images": [
+            "11",
+            "12"
           ]
         }
       ]
