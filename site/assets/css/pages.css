@@ -9,8 +9,6 @@
 }
 .page-title { font-size: clamp(38px, 6vw, 96px); line-height: 0.92; letter-spacing: -0.025em; margin-top: 18px; }
 .page-title em { font-style: italic; }
-/* "Explore the possibilities" is a longer line than the other page titles, so it is set smaller. */
-.page-contact .page-title { font-size: clamp(30px, 4vw, 64px); }
 .page-head__row {
   display: flex;
   justify-content: space-between;
@@ -22,6 +20,29 @@
 .page-head__intro { max-width: 46ch; }
 
 /* ---------- Project rows ---------- */
+/* Hospitality / Residential tabs above the project list. */
+.pfilter { margin-top: clamp(28px, 3vw, 44px); }
+.pfilter[hidden] { display: none; }
+/* Plain words like the top menu: no pills, no lines. The chosen one is solid, the others softer. */
+.pfilter .chips { gap: clamp(18px, 3vw, 40px); }
+.pfilter .chip span {
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0.45;
+  transition: opacity 0.4s var(--ease);
+}
+.pfilter .chip:hover span { opacity: 0.8; border: 0; }
+.pfilter .chip input:checked + span { opacity: 1; background: none; color: var(--ink); }
+/* No line between the tabs and the first project. */
+.plist .prow:first-child { border-top: 0; }
+
 .prow {
   display: grid;
   grid-template-columns: minmax(260px, 1fr) 2.3fr;

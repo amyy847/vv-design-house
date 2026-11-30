@@ -202,7 +202,7 @@
   list-style: none;
   margin: clamp(56px, 8vw, 110px) 0 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: clamp(10px, 1.2vw, 18px);
 }
 .stat {
@@ -257,7 +257,6 @@
 }
 @media (max-width: 600px) {
   .founder { grid-template-columns: 1fr; }
-  .stats { grid-template-columns: 1fr; }
   .founder__portrait { aspect-ratio: 4 / 5; }
   .stat { min-height: 150px; }
 }

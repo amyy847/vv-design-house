@@ -1,5 +1,5 @@
 import {
-  motion, initSmoothScroll, initPage, loadProjects, projectImg, projectUrl, place, pad, revealText, revealPage,
+  gsap, ScrollTrigger, motion, initSmoothScroll, initPage, loadProjects, projectImg, projectUrl, place, pad, revealText, revealPage,
 } from './core.js';
 
 const $ = (s, root = document) => root.querySelector(s);
@@ -11,27 +11,72 @@ initSmoothScroll();
 const projects = await loadProjects();
 
 $$('[data-project-count]').forEach((el) => (el.textContent = pad(projects.length)));
-$('.plist').innerHTML = projects.map(row).join('');
-document.querySelectorAll('.slider').forEach(initSlider);
+
+// Tabs: All, then one per category (Hospitality, Residential…). The choice is kept in the address
+// (?type=residential) so a filtered view can be shared.
+const categories = [...new Set(projects.map((p) => p.category).filter(Boolean))];
+const slug = (c) => c.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+let filter = categories.find((c) => slug(c) === new URLSearchParams(location.search).get('type')) || 'all';
+
+function renderList(reveal) {
+  const shown = filter === 'all' ? projects : projects.filter((p) => p.category === filter);
+  const list = $('.plist');
+  list.innerHTML = shown.map((p, i) => row(p, i, reveal)).join('');
+  $$('.slider', list).forEach(initSlider);
+  return $$('.prow', list);
+}
+
+function setupTabs() {
+  const box = $('.pfilter');
+  if (categories.length < 2) return;
+  const tabs = ['all', ...categories];
+  $('.chips', box).innerHTML = tabs.map((t) => `
+    <label class="chip"><input type="radio" name="category" value="${t}"${t === filter ? ' checked' : ''}><span>${t === 'all' ? 'All' : t}</span></label>`).join('');
+  box.hidden = false;
+  box.addEventListener('change', (e) => {
+    filter = e.target.value;
+    const url = new URL(location.href);
+    if (filter === 'all') url.searchParams.delete('type'); else url.searchParams.set('type', slug(filter));
+    history.replaceState(null, '', url);
+    const list = $('.plist');
+    if (!motion) { renderList(false); return; }
+    // One soft crossfade: the list fades out, is swapped, and fades back in while the page height eases
+    // to the new length, so nothing jumps.
+    gsap.killTweensOf(list);
+    const from = list.offsetHeight;
+    list.style.minHeight = `${from}px`;
+    gsap.to(list, {
+      opacity: 0, duration: 0.45, ease: 'power1.inOut',
+      onComplete: () => {
+        renderList(false);
+        list.style.minHeight = '';
+        const to = list.offsetHeight;
+        gsap.fromTo(list, { minHeight: from }, { minHeight: to, duration: 0.9, ease: 'power2.inOut', clearProps: 'minHeight', onUpdate: () => ScrollTrigger?.update(), onComplete: () => ScrollTrigger?.refresh() });
+        gsap.fromTo(list, { opacity: 0 }, { opacity: 1, duration: 0.9, ease: 'power1.inOut', clearProps: 'opacity', overwrite: false });
+      },
+    });
+  });
+}
+
+renderList(true);
+setupTabs();
 revealText($('.page-title'), { start: 'top 95%' });
 initPage();
 revealPage();
 
 function details(p) {
   return [
-    ['Category', p.category],
     ['Location', place(p)],
     ['Area', p.area],
     ['Year', p.year],
   ].filter(([, v]) => v);
 }
 
-function row(p, i) {
+function row(p, i, reveal = true) {
   const photos = p.images.slice(0, SLIDER_MAX);
   return `
-  <article class="prow" data-reveal>
+  <article class="prow"${reveal ? ' data-reveal' : ''}>
     <div class="prow__info">
-      <p class="prow__index label">${pad(i + 1)}${p.year ? ` — ${p.year}` : ''}</p>
       <h2 class="prow__title"><a href="${projectUrl(p)}">${p.title}</a></h2>
       ${p.tagline ? `<p class="prow__tagline">${p.tagline}</p>` : ''}
       <dl class="prow__details label">
@@ -71,14 +116,18 @@ function initSlider(slider) {
     next.disabled = track.scrollLeft >= max - 2;
   };
 
-  // Step to the next photo that is not fully in view.
+  // Step to the next photo that is not fully in view. Positions are measured against the track itself:
+  // offsetLeft would include the track's distance from the page edge and stop the arrows part-way.
   const step = (dir) => {
-    const items = $$('.slider__item', track);
+    const box = track.getBoundingClientRect().left;
+    const items = $$('.slider__item', track).map((el) => ({ el, left: el.getBoundingClientRect().left - box + track.scrollLeft }));
     const left = track.scrollLeft;
+    const max = track.scrollWidth - track.clientWidth;
     const target = dir > 0
-      ? items.find((el) => el.offsetLeft > left + 4)
-      : [...items].reverse().find((el) => el.offsetLeft < left - 4);
-    track.scrollTo({ left: target ? target.offsetLeft : 0, behavior: motion ? 'smooth' : 'auto' });
+      ? items.find((i) => i.left > left + 4)
+      : [...items].reverse().find((i) => i.left < left - 4);
+    const to = target ? Math.min(max, target.left) : (dir > 0 ? max : 0);
+    track.scrollTo({ left: to, behavior: motion ? 'smooth' : 'auto' });
   };
   prev.addEventListener('click', () => step(-1));
   next.addEventListener('click', () => step(1));
