@@ -43,14 +43,9 @@
       ],
       "images": [
         {
-          "file": "01",
-          "w": 1779,
-          "h": 1184
-        },
-        {
-          "file": "02",
-          "w": 1500,
-          "h": 2000
+          "file": "17",
+          "w": 932,
+          "h": 1296
         },
         {
           "file": "03",
@@ -58,19 +53,19 @@
           "h": 2000
         },
         {
-          "file": "04",
-          "w": 2000,
-          "h": 1331
+          "file": "02",
+          "w": 1500,
+          "h": 2000
         },
         {
-          "file": "05",
-          "w": 2000,
-          "h": 1333
-        },
-        {
-          "file": "06",
+          "file": "16",
           "w": 2000,
           "h": 1334
+        },
+        {
+          "file": "01",
+          "w": 1779,
+          "h": 1184
         },
         {
           "file": "07",
@@ -98,14 +93,14 @@
           "h": 1085
         },
         {
-          "file": "12",
-          "w": 1509,
-          "h": 1006
-        },
-        {
           "file": "13",
           "w": 1611,
           "h": 1074
+        },
+        {
+          "file": "12",
+          "w": 1509,
+          "h": 1006
         },
         {
           "file": "14",
@@ -118,14 +113,19 @@
           "h": 1333
         },
         {
-          "file": "16",
+          "file": "04",
           "w": 2000,
-          "h": 1334
+          "h": 1331
         },
         {
-          "file": "17",
-          "w": 932,
-          "h": 1296
+          "file": "05",
+          "w": 2000,
+          "h": 1333
+        },
+        {
+          "file": "06",
+          "w": 2000,
+          "h": 1334
         },
         {
           "file": "18",
@@ -161,18 +161,20 @@
             "A project that exudes a blend of luxury and ancient charm, with rich, warm hues reflecting the golden sands and deep blues of the Nile."
           ],
           "images": [
-            "02",
-            "03"
+            "03",
+            "02"
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
-          "title": "The dining experience",
+          "title": "An atmosphere of opulence",
+          "text": [
+            "Step into a sanctuary of warmth, adorned with sleek marble surfaces, ambient golden lighting and plush relaxation lounges."
+          ],
           "images": [
-            "04",
-            "05",
-            "06"
+            "16",
+            "01"
           ]
         },
         {
@@ -198,8 +200,8 @@
           "layout": "grid",
           "images": [
             "11",
-            "12",
             "13",
+            "12",
             "14"
           ]
         },
@@ -211,19 +213,22 @@
           ]
         },
         {
-          "layout": "collage",
-          "align": "right",
-          "title": "An atmosphere of opulence",
-          "text": [
-            "Step into a sanctuary of warmth, adorned with sleek marble surfaces, ambient golden lighting and plush relaxation lounges."
-          ],
+          "layout": "full",
+          "title": "The dining experience",
           "images": [
-            "16",
-            "17"
+            "04"
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
+          "align": "right",
+          "images": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "layout": "feature",
           "title": "The rooftop",
           "text": [
             "A rooftop that defines innovative design and functional elegance, designed to elevate the guest experience, with open, airy spaces and panoramic views.",
@@ -255,235 +260,16 @@
       "country": "",
       "area": "",
       "brief": "",
-      "concept": "Designed to create a sense of connection: the living area balances lines, soft textures and a complementary material palette.",
-      "outcome": "",
-      "images": [
-        {
-          "file": "01",
-          "w": 2000,
-          "h": 1517
-        },
-        {
-          "file": "02",
-          "w": 2000,
-          "h": 1334
-        },
-        {
-          "file": "03",
-          "w": 1500,
-          "h": 1500
-        },
-        {
-          "file": "04",
-          "w": 2000,
-          "h": 1333
-        },
-        {
-          "file": "05",
-          "w": 1320,
-          "h": 881
-        },
-        {
-          "file": "06",
-          "w": 1176,
-          "h": 1154
-        },
-        {
-          "file": "07",
-          "w": 1485,
-          "h": 1455
-        },
-        {
-          "file": "08",
-          "w": 880,
-          "h": 587
-        },
-        {
-          "file": "09",
-          "w": 1100,
-          "h": 734
-        },
-        {
-          "file": "10",
-          "w": 900,
-          "h": 900
-        },
-        {
-          "file": "11",
-          "w": 1200,
-          "h": 1050
-        },
-        {
-          "file": "12",
-          "w": 900,
-          "h": 900
-        },
-        {
-          "file": "13",
-          "w": 1500,
-          "h": 834
-        },
-        {
-          "file": "14",
-          "w": 1250,
-          "h": 1250
-        },
-        {
-          "file": "15",
-          "w": 1250,
-          "h": 1250
-        },
-        {
-          "file": "16",
-          "w": 1200,
-          "h": 1200
-        },
-        {
-          "file": "17",
-          "w": 800,
-          "h": 800
-        },
-        {
-          "file": "18",
-          "w": 1200,
-          "h": 923
-        },
-        {
-          "file": "19",
-          "w": 1440,
-          "h": 1108
-        },
-        {
-          "file": "20",
-          "w": 1200,
-          "h": 924
-        },
-        {
-          "file": "21",
-          "w": 1200,
-          "h": 923
-        }
-      ],
-      "slug": "paradise-katameya",
-      "title": "Paradise Katameya",
-      "color": "#cfc9bf",
-      "tagline": "Blending sculptural design with nature",
-      "summary": "A home built around a double-height living space, framed in water and light.",
-      "quote": "Warm timber. Soft stone. Seamless transitions.",
-      "spaces": [
-        {
-          "title": "Double-height living space",
-          "text": ""
-        },
-        {
-          "title": "Spatial continuity",
-          "text": "Designed to create a sense of connection, the living area balances lines, soft textures and a complementary material palette."
-        },
-        {
-          "title": "Defined by lines",
-          "text": ""
-        },
-        {
-          "title": "Framed in water and light",
-          "text": "An escape in every line."
-        }
-      ],
-      "hidden": true,
-      "chapters": [
-        {
-          "layout": "full",
-          "title": "Blending sculptural design with nature",
-          "images": [
-            "02"
-          ]
-        },
-        {
-          "layout": "quote",
-          "quote": "Double height living space.",
-          "images": [
-            "03"
-          ]
-        },
-        {
-          "layout": "feature",
-          "title": "Spatial continuity",
-          "text": [
-            "Designed to create a sense of connection, the living area balances lines, soft textures and a complementary material palette."
-          ],
-          "images": [
-            "04",
-            "05",
-            "06"
-          ]
-        },
-        {
-          "layout": "collage",
-          "align": "right",
-          "images": [
-            "07",
-            "08",
-            "09"
-          ]
-        },
-        {
-          "layout": "feature",
-          "images": [
-            "10",
-            "11",
-            "12"
-          ]
-        },
-        {
-          "layout": "collage",
-          "align": "right",
-          "title": "Warm timber. Soft stone. Seamless transitions.",
-          "images": [
-            "13",
-            "14",
-            "15"
-          ]
-        },
-        {
-          "layout": "collage",
-          "title": "Defined by lines",
-          "images": [
-            "16",
-            "17"
-          ]
-        },
-        {
-          "layout": "collage",
-          "align": "right",
-          "title": "Framed in water and light",
-          "text": [
-            "An escape in every line."
-          ],
-          "images": [
-            "18",
-            "19",
-            "20",
-            "21"
-          ]
-        }
-      ]
-    },
-    {
-      "category": "Residential",
-      "year": "",
-      "city": "",
-      "country": "",
-      "area": "",
-      "brief": "",
       "concept": "Oak and soft curves, arched niches and natural textures, filtered light and muted tones, olive stone and warm neutrals.",
       "outcome": "",
       "images": [
         {
-          "file": "01",
+          "file": "02",
           "w": 2000,
           "h": 1331
         },
         {
-          "file": "02",
+          "file": "01",
           "w": 2000,
           "h": 1331
         },
@@ -493,7 +279,7 @@
           "h": 2000
         },
         {
-          "file": "04",
+          "file": "06",
           "w": 1208,
           "h": 1815
         },
@@ -503,7 +289,7 @@
           "h": 1773
         },
         {
-          "file": "06",
+          "file": "04",
           "w": 1208,
           "h": 1815
         },
@@ -538,9 +324,9 @@
           "h": 2000
         },
         {
-          "file": "13",
-          "w": 2000,
-          "h": 1331
+          "file": "15",
+          "w": 1060,
+          "h": 1593
         },
         {
           "file": "14",
@@ -548,12 +334,7 @@
           "h": 2000
         },
         {
-          "file": "15",
-          "w": 1060,
-          "h": 1593
-        },
-        {
-          "file": "16",
+          "file": "13",
           "w": 2000,
           "h": 1331
         },
@@ -568,14 +349,14 @@
           "h": 1587
         },
         {
+          "file": "16",
+          "w": 2000,
+          "h": 1331
+        },
+        {
           "file": "19",
           "w": 1529,
           "h": 1210
-        },
-        {
-          "file": "20",
-          "w": 1331,
-          "h": 2000
         },
         {
           "file": "21",
@@ -583,12 +364,7 @@
           "h": 2000
         },
         {
-          "file": "22",
-          "w": 2000,
-          "h": 1333
-        },
-        {
-          "file": "23",
+          "file": "20",
           "w": 1331,
           "h": 2000
         },
@@ -596,6 +372,16 @@
           "file": "24",
           "w": 805,
           "h": 1210
+        },
+        {
+          "file": "23",
+          "w": 1331,
+          "h": 2000
+        },
+        {
+          "file": "22",
+          "w": 2000,
+          "h": 1333
         },
         {
           "file": "25",
@@ -608,12 +394,12 @@
           "h": 2000
         },
         {
-          "file": "27",
+          "file": "28",
           "w": 1208,
           "h": 1815
         },
         {
-          "file": "28",
+          "file": "27",
           "w": 1208,
           "h": 1815
         },
@@ -628,14 +414,14 @@
           "h": 1331
         },
         {
-          "file": "31",
-          "w": 1331,
-          "h": 2000
-        },
-        {
           "file": "32",
           "w": 1208,
           "h": 1815
+        },
+        {
+          "file": "31",
+          "w": 1331,
+          "h": 2000
         },
         {
           "file": "33",
@@ -658,14 +444,14 @@
           "h": 1331
         },
         {
-          "file": "37",
-          "w": 1815,
-          "h": 1208
-        },
-        {
           "file": "38",
           "w": 779,
           "h": 1170
+        },
+        {
+          "file": "37",
+          "w": 1815,
+          "h": 1208
         },
         {
           "file": "39",
@@ -746,54 +532,63 @@
           "layout": "collage",
           "align": "right",
           "images": [
-            "04",
+            "06",
             "05",
-            "06"
+            "04"
           ]
         },
         {
-          "layout": "collage",
+          "layout": "full",
           "title": "Oak and soft curves",
           "text": [
             "Arched niches, natural textures."
           ],
           "images": [
-            "07",
+            "07"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
             "08"
           ]
         },
         {
           "layout": "collage",
-          "align": "right",
           "title": "Filtered light, muted tones",
           "images": [
             "09",
-            "10",
+            "10"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "images": [
             "11",
             "12"
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "title": "Olive stone, warm neutrals",
           "images": [
-            "13",
-            "14",
-            "15"
+            "15",
+            "14"
           ]
         },
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "full",
           "images": [
-            "16",
-            "17"
+            "13"
           ]
         },
         {
-          "layout": "feature",
+          "layout": "grid",
           "images": [
+            "17",
             "18",
+            "16",
             "19"
           ]
         },
@@ -801,26 +596,32 @@
           "layout": "feature",
           "align": "right",
           "images": [
-            "20",
-            "21"
+            "21",
+            "20"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "A bedroom suite with its own vanity",
+          "images": [
+            "24",
+            "23"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "images": [
+            "22",
+            "25",
+            "26"
           ]
         },
         {
           "layout": "feature",
-          "title": "A bedroom suite with its own vanity",
           "images": [
-            "22",
-            "23",
-            "24"
-          ]
-        },
-        {
-          "layout": "grid",
-          "images": [
-            "25",
-            "26",
-            "27",
-            "28"
+            "28",
+            "27"
           ]
         },
         {
@@ -832,11 +633,11 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Contrasting tiles",
           "images": [
-            "31",
             "32",
+            "31",
             "33"
           ]
         },
@@ -857,8 +658,8 @@
           "title": "Designed for shared stays",
           "images": [
             "36",
-            "37",
             "38",
+            "37",
             "39"
           ]
         },
@@ -939,14 +740,24 @@
           "h": 1280
         },
         {
+          "file": "03",
+          "w": 1663,
+          "h": 1188
+        },
+        {
           "file": "02",
           "w": 2000,
           "h": 1574
         },
         {
-          "file": "03",
-          "w": 1663,
-          "h": 1188
+          "file": "20",
+          "w": 1059,
+          "h": 1412
+        },
+        {
+          "file": "19",
+          "w": 1507,
+          "h": 2000
         },
         {
           "file": "04",
@@ -969,39 +780,14 @@
           "h": 1250
         },
         {
-          "file": "08",
-          "w": 997,
-          "h": 997
-        },
-        {
-          "file": "09",
-          "w": 997,
-          "h": 997
-        },
-        {
-          "file": "10",
-          "w": 997,
-          "h": 997
-        },
-        {
-          "file": "11",
-          "w": 990,
-          "h": 990
-        },
-        {
-          "file": "12",
-          "w": 540,
-          "h": 720
-        },
-        {
-          "file": "13",
-          "w": 997,
-          "h": 997
-        },
-        {
           "file": "14",
           "w": 2000,
           "h": 1331
+        },
+        {
+          "file": "17",
+          "w": 2000,
+          "h": 1233
         },
         {
           "file": "15",
@@ -1014,24 +800,9 @@
           "h": 1233
         },
         {
-          "file": "17",
+          "file": "22",
           "w": 2000,
-          "h": 1233
-        },
-        {
-          "file": "18",
-          "w": 1405,
-          "h": 2000
-        },
-        {
-          "file": "19",
-          "w": 1507,
-          "h": 2000
-        },
-        {
-          "file": "20",
-          "w": 1059,
-          "h": 1412
+          "h": 1330
         },
         {
           "file": "21",
@@ -1039,9 +810,39 @@
           "h": 1238
         },
         {
-          "file": "22",
-          "w": 2000,
-          "h": 1330
+          "file": "18",
+          "w": 1405,
+          "h": 2000
+        },
+        {
+          "file": "08",
+          "w": 997,
+          "h": 997
+        },
+        {
+          "file": "11",
+          "w": 990,
+          "h": 990
+        },
+        {
+          "file": "09",
+          "w": 997,
+          "h": 997
+        },
+        {
+          "file": "12",
+          "w": 540,
+          "h": 720
+        },
+        {
+          "file": "10",
+          "w": 997,
+          "h": 997
+        },
+        {
+          "file": "13",
+          "w": 997,
+          "h": 997
         },
         {
           "file": "23",
@@ -1064,13 +865,24 @@
           "layout": "collage",
           "title": "Bringing luxury and relaxation together on the water",
           "images": [
-            "02",
-            "03"
+            "03",
+            "02"
           ]
         },
         {
           "layout": "collage",
           "align": "right",
+          "title": "The Lumière Suite",
+          "text": [
+            "Dine with a view."
+          ],
+          "images": [
+            "20",
+            "19"
+          ]
+        },
+        {
+          "layout": "collage",
           "title": "Textures and materials",
           "text": [
             "A blend carefully selected to create a sense of warmth and sophistication. Rich, polished wood accents complement soft, luxurious velvet upholstery, while marble surfaces add a touch of timeless elegance."
@@ -1084,21 +896,6 @@
         },
         {
           "layout": "collage",
-          "title": "The dining area",
-          "text": [
-            "Timeless elegance, where sophisticated design meets effortless comfort. Warm, ambient lighting casts a soft glow over the space, highlighting the rich textures of the custom-crafted furniture and luxurious finishes."
-          ],
-          "images": [
-            "08",
-            "09",
-            "10",
-            "11",
-            "12",
-            "13"
-          ]
-        },
-        {
-          "layout": "collage",
           "align": "right",
           "title": "Junior suite & cabin",
           "text": [
@@ -1106,29 +903,38 @@
           ],
           "images": [
             "14",
+            "17",
             "15",
-            "16",
-            "17"
+            "16"
           ]
         },
         {
-          "layout": "feature",
-          "title": "The Lumière Suite",
-          "text": [
-            "Dine with a view."
-          ],
+          "layout": "full",
           "images": [
-            "18",
-            "19",
-            "20"
+            "22"
           ]
         },
         {
           "layout": "feature",
-          "align": "right",
           "images": [
             "21",
-            "22"
+            "18"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "The dining area",
+          "text": [
+            "Timeless elegance, where sophisticated design meets effortless comfort. Warm, ambient lighting casts a soft glow over the space, highlighting the rich textures of the custom-crafted furniture and luxurious finishes."
+          ],
+          "images": [
+            "08",
+            "11",
+            "09",
+            "12",
+            "10",
+            "13"
           ]
         },
         {
@@ -1185,7 +991,17 @@
           "h": 1333
         },
         {
-          "file": "02",
+          "file": "14",
+          "w": 1101,
+          "h": 1468
+        },
+        {
+          "file": "15",
+          "w": 1441,
+          "h": 961
+        },
+        {
+          "file": "04",
           "w": 1440,
           "h": 960
         },
@@ -1195,7 +1011,7 @@
           "h": 960
         },
         {
-          "file": "04",
+          "file": "02",
           "w": 1440,
           "h": 960
         },
@@ -1210,12 +1026,12 @@
           "h": 1101
         },
         {
-          "file": "07",
+          "file": "08",
           "w": 2000,
           "h": 1333
         },
         {
-          "file": "08",
+          "file": "07",
           "w": 2000,
           "h": 1333
         },
@@ -1243,31 +1059,31 @@
           "file": "13",
           "w": 2000,
           "h": 1333
-        },
-        {
-          "file": "14",
-          "w": 1101,
-          "h": 1468
-        },
-        {
-          "file": "15",
-          "w": 1441,
-          "h": 961
         }
       ],
       "chapters": [
         {
-          "layout": "feature",
-          "title": "A project that combines nature with sophistication",
+          "layout": "collage",
+          "title": "Sundeck",
+          "text": [
+            "A fusion of elegance, comfort and serenity. This sundeck interior design features clean, aesthetic tones to create the perfect retreat."
+          ],
           "images": [
-            "02",
-            "03",
-            "04"
+            "14",
+            "15"
           ]
         },
         {
           "layout": "collage",
           "align": "right",
+          "images": [
+            "04",
+            "03",
+            "02"
+          ]
+        },
+        {
+          "layout": "collage",
           "title": "Natural sophistication",
           "text": [
             "A refined lobby bar where warm wood finishes, marble accents, soft lighting and lush greenery come together to create a calm yet sophisticated social space."
@@ -1278,38 +1094,27 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
+          "align": "right",
           "title": "The suites",
           "images": [
-            "07",
             "08",
+            "07",
             "09"
           ]
         },
         {
           "layout": "feature",
-          "align": "right",
           "images": [
             "10",
             "11"
           ]
         },
         {
-          "layout": "feature",
+          "layout": "dark",
           "images": [
             "12",
             "13"
-          ]
-        },
-        {
-          "layout": "dark",
-          "title": "Sundeck",
-          "text": [
-            "A fusion of elegance, comfort and serenity. This sundeck interior design features clean, aesthetic tones to create the perfect retreat."
-          ],
-          "images": [
-            "14",
-            "15"
           ]
         }
       ]
@@ -1324,26 +1129,6 @@
       "concept": "Timeless details, modern aesthetic.",
       "outcome": "",
       "images": [
-        {
-          "file": "01",
-          "w": 2000,
-          "h": 1275
-        },
-        {
-          "file": "02",
-          "w": 1400,
-          "h": 1400
-        },
-        {
-          "file": "03",
-          "w": 1010,
-          "h": 1342
-        },
-        {
-          "file": "04",
-          "w": 1109,
-          "h": 1425
-        },
         {
           "file": "05",
           "w": 2000,
@@ -1360,9 +1145,29 @@
           "h": 1335
         },
         {
+          "file": "02",
+          "w": 1400,
+          "h": 1400
+        },
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1275
+        },
+        {
           "file": "08",
           "w": 1839,
           "h": 1335
+        },
+        {
+          "file": "04",
+          "w": 1109,
+          "h": 1425
+        },
+        {
+          "file": "03",
+          "w": 1010,
+          "h": 1342
         }
       ],
       "slug": "creek-town",
@@ -1373,29 +1178,29 @@
       "chapters": [
         {
           "layout": "feature",
+          "images": [
+            "06",
+            "07",
+            "02"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
           "title": "Layered with character",
           "text": [
             "Timeless details. Modern aesthetic."
           ],
           "images": [
-            "02",
-            "03",
-            "04"
-          ]
-        },
-        {
-          "layout": "full",
-          "images": [
-            "05"
-          ]
-        },
-        {
-          "layout": "feature",
-          "align": "right",
-          "images": [
-            "06",
-            "07",
+            "01",
             "08"
+          ]
+        },
+        {
+          "layout": "dark",
+          "images": [
+            "04",
+            "03"
           ]
         }
       ]
@@ -1405,7 +1210,6 @@
       "title": "Al Batros Dahabeya",
       "category": "Hospitality",
       "tagline": "A sanctuary at sea",
-      "cover": "12",
       "year": "",
       "city": "",
       "country": "",
@@ -1435,34 +1239,24 @@
       ],
       "images": [
         {
-          "file": "01",
-          "w": 1640,
-          "h": 1311
-        },
-        {
-          "file": "02",
-          "w": 660,
-          "h": 660
-        },
-        {
-          "file": "03",
-          "w": 660,
-          "h": 660
-        },
-        {
-          "file": "04",
-          "w": 800,
-          "h": 489
-        },
-        {
-          "file": "05",
-          "w": 600,
-          "h": 422
-        },
-        {
           "file": "06",
           "w": 1925,
           "h": 1890
+        },
+        {
+          "file": "12",
+          "w": 990,
+          "h": 668
+        },
+        {
+          "file": "13",
+          "w": 1086,
+          "h": 723
+        },
+        {
+          "file": "14",
+          "w": 1000,
+          "h": 668
         },
         {
           "file": "07",
@@ -1480,6 +1274,31 @@
           "h": 563
         },
         {
+          "file": "05",
+          "w": 600,
+          "h": 422
+        },
+        {
+          "file": "03",
+          "w": 660,
+          "h": 660
+        },
+        {
+          "file": "02",
+          "w": 660,
+          "h": 660
+        },
+        {
+          "file": "04",
+          "w": 800,
+          "h": 489
+        },
+        {
+          "file": "01",
+          "w": 1640,
+          "h": 1311
+        },
+        {
           "file": "10",
           "w": 2000,
           "h": 1125
@@ -1488,49 +1307,24 @@
           "file": "11",
           "w": 2000,
           "h": 1125
-        },
-        {
-          "file": "12",
-          "w": 1086,
-          "h": 726
-        },
-        {
-          "file": "13",
-          "w": 1086,
-          "h": 723
-        },
-        {
-          "file": "14",
-          "w": 1000,
-          "h": 668
         }
       ],
       "chapters": [
         {
-          "layout": "collage",
-          "title": "A graceful welcome",
-          "text": [
-            "A light-filled reception designed around soft neutrals, natural textures and sculptural details, creating an elegant and inviting arrival."
-          ],
-          "images": [
-            "02",
-            "03",
-            "04",
-            "05"
-          ]
-        },
-        {
-          "layout": "full",
-          "title": "Elegant view",
-          "text": [
-            "Large panoramic windows fill the rooms with natural light and offer uninterrupted views."
-          ],
-          "images": [
-            "06"
-          ]
-        },
-        {
           "layout": "feature",
+          "title": "Spa & wellness",
+          "text": [
+            "Large panoramic windows fill the rooms with natural light and offer uninterrupted views.",
+            "Spaces flow seamlessly from tranquil spa areas to elegant lounges, offering guests a journey of comfort, rejuvenation and mindful living. From spa treatments and wellness experiences to peaceful relaxation areas and fitness spaces, every detail is designed to create a holistic onboard experience focused on wellbeing, comfort and understated elegance."
+          ],
+          "images": [
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "layout": "collage",
           "align": "right",
           "title": "Contemporary aesthetic",
           "text": [
@@ -1544,6 +1338,20 @@
         },
         {
           "layout": "collage",
+          "title": "A graceful welcome",
+          "text": [
+            "A light-filled reception designed around soft neutrals, natural textures and sculptural details, creating an elegant and inviting arrival."
+          ],
+          "images": [
+            "05",
+            "03",
+            "02",
+            "04",
+            "01"
+          ]
+        },
+        {
+          "layout": "dark",
           "title": "Private retreat",
           "text": [
             "Thoughtfully designed details extend through the sleeping and bathing spaces, balancing functionality with a warm, refined aesthetic."
@@ -1551,17 +1359,6 @@
           "images": [
             "10",
             "11"
-          ]
-        },
-        {
-          "layout": "dark",
-          "title": "Spa & wellness",
-          "text": [
-            "Spaces flow seamlessly from tranquil spa areas to elegant lounges, offering guests a journey of comfort, rejuvenation and mindful living. From spa treatments and wellness experiences to peaceful relaxation areas and fitness spaces, every detail is designed to create a holistic onboard experience focused on wellbeing, comfort and understated elegance."
-          ],
-          "images": [
-            "13",
-            "14"
           ]
         }
       ]
@@ -1577,14 +1374,14 @@
       "outcome": "",
       "images": [
         {
-          "file": "01",
-          "w": 2000,
-          "h": 2000
-        },
-        {
           "file": "02",
           "w": 1610,
           "h": 1610
+        },
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 2000
         },
         {
           "file": "03",
@@ -1597,29 +1394,14 @@
           "h": 2000
         },
         {
-          "file": "05",
-          "w": 1840,
-          "h": 1840
-        },
-        {
-          "file": "06",
-          "w": 1610,
-          "h": 1610
+          "file": "09",
+          "w": 1188,
+          "h": 1485
         },
         {
           "file": "07",
           "w": 800,
           "h": 1000
-        },
-        {
-          "file": "08",
-          "w": 1610,
-          "h": 1074
-        },
-        {
-          "file": "09",
-          "w": 1188,
-          "h": 1485
         },
         {
           "file": "10",
@@ -1632,9 +1414,24 @@
           "h": 1188
         },
         {
+          "file": "08",
+          "w": 1610,
+          "h": 1074
+        },
+        {
           "file": "12",
           "w": 1172,
           "h": 1188
+        },
+        {
+          "file": "05",
+          "w": 1840,
+          "h": 1840
+        },
+        {
+          "file": "06",
+          "w": 1610,
+          "h": 1610
         }
       ],
       "slug": "fa-ng",
@@ -1645,29 +1442,29 @@
       "quote": "Glass, stone & brass.",
       "chapters": [
         {
-          "layout": "feature",
+          "layout": "full",
+          "images": [
+            "01"
+          ]
+        },
+        {
+          "layout": "full",
           "title": "Sun-soaked, relaxed living",
           "images": [
-            "02",
-            "03",
+            "03"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
             "04"
           ]
         },
         {
-          "layout": "collage",
-          "align": "right",
-          "title": "A layered dialogue of colour, texture and pattern",
-          "images": [
-            "05",
-            "06",
-            "07"
-          ]
-        },
-        {
           "layout": "feature",
           "images": [
-            "08",
-            "09"
+            "09",
+            "07"
           ]
         },
         {
@@ -1683,10 +1480,252 @@
           ]
         },
         {
+          "layout": "full",
+          "images": [
+            "08"
+          ]
+        },
+        {
           "layout": "quote",
           "quote": "Glass, stone & brass.",
           "images": [
             "12"
+          ]
+        },
+        {
+          "layout": "dark",
+          "title": "A layered dialogue of colour, texture and pattern",
+          "images": [
+            "05",
+            "06"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Residential",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "brief": "",
+      "concept": "Designed to create a sense of connection: the living area balances lines, soft textures and a complementary material palette.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1517
+        },
+        {
+          "file": "02",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "03",
+          "w": 1500,
+          "h": 1500
+        },
+        {
+          "file": "06",
+          "w": 1176,
+          "h": 1154
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 1333
+        },
+        {
+          "file": "05",
+          "w": 1320,
+          "h": 881
+        },
+        {
+          "file": "07",
+          "w": 1485,
+          "h": 1455
+        },
+        {
+          "file": "08",
+          "w": 880,
+          "h": 587
+        },
+        {
+          "file": "09",
+          "w": 1100,
+          "h": 734
+        },
+        {
+          "file": "12",
+          "w": 900,
+          "h": 900
+        },
+        {
+          "file": "11",
+          "w": 1200,
+          "h": 1050
+        },
+        {
+          "file": "10",
+          "w": 900,
+          "h": 900
+        },
+        {
+          "file": "13",
+          "w": 1500,
+          "h": 834
+        },
+        {
+          "file": "14",
+          "w": 1250,
+          "h": 1250
+        },
+        {
+          "file": "15",
+          "w": 1250,
+          "h": 1250
+        },
+        {
+          "file": "17",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "file": "16",
+          "w": 1200,
+          "h": 1200
+        },
+        {
+          "file": "18",
+          "w": 1200,
+          "h": 923
+        },
+        {
+          "file": "19",
+          "w": 1440,
+          "h": 1108
+        },
+        {
+          "file": "20",
+          "w": 1200,
+          "h": 924
+        },
+        {
+          "file": "21",
+          "w": 1200,
+          "h": 923
+        }
+      ],
+      "slug": "paradise-katameya",
+      "title": "Paradise Katameya",
+      "color": "#cfc9bf",
+      "tagline": "Blending sculptural design with nature",
+      "summary": "A home built around a double-height living space, framed in water and light.",
+      "quote": "Warm timber. Soft stone. Seamless transitions.",
+      "spaces": [
+        {
+          "title": "Double-height living space",
+          "text": ""
+        },
+        {
+          "title": "Spatial continuity",
+          "text": "Designed to create a sense of connection, the living area balances lines, soft textures and a complementary material palette."
+        },
+        {
+          "title": "Defined by lines",
+          "text": ""
+        },
+        {
+          "title": "Framed in water and light",
+          "text": "An escape in every line."
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "full",
+          "title": "Blending sculptural design with nature",
+          "images": [
+            "02"
+          ]
+        },
+        {
+          "layout": "quote",
+          "quote": "Double height living space.",
+          "images": [
+            "03"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
+            "06"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Spatial continuity",
+          "text": [
+            "Designed to create a sense of connection, the living area balances lines, soft textures and a complementary material palette."
+          ],
+          "images": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "images": [
+            "07",
+            "08",
+            "09"
+          ]
+        },
+        {
+          "layout": "collage",
+          "images": [
+            "12",
+            "11",
+            "10"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "title": "Warm timber. Soft stone. Seamless transitions.",
+          "images": [
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Defined by lines",
+          "images": [
+            "17",
+            "16"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "Framed in water and light",
+          "text": [
+            "An escape in every line."
+          ],
+          "images": [
+            "18",
+            "19"
+          ]
+        },
+        {
+          "layout": "dark",
+          "images": [
+            "20",
+            "21"
           ]
         }
       ]
@@ -1696,7 +1735,7 @@
       "title": "Osiria Dahbeya",
       "category": "Hospitality",
       "tagline": "A cultural experience",
-      "cover": "18",
+      "cover": "04",
       "year": "",
       "city": "",
       "country": "",
@@ -1734,21 +1773,6 @@
       ],
       "images": [
         {
-          "file": "01",
-          "w": 2000,
-          "h": 1332
-        },
-        {
-          "file": "02",
-          "w": 2000,
-          "h": 1332
-        },
-        {
-          "file": "03",
-          "w": 1000,
-          "h": 667
-        },
-        {
           "file": "04",
           "w": 2000,
           "h": 1334
@@ -1764,14 +1788,24 @@
           "h": 1167
         },
         {
-          "file": "07",
+          "file": "03",
+          "w": 1000,
+          "h": 667
+        },
+        {
+          "file": "01",
           "w": 2000,
           "h": 1332
         },
         {
-          "file": "08",
+          "file": "02",
           "w": 2000,
-          "h": 1399
+          "h": 1332
+        },
+        {
+          "file": "11",
+          "w": 2000,
+          "h": 1332
         },
         {
           "file": "09",
@@ -1784,7 +1818,12 @@
           "h": 1436
         },
         {
-          "file": "11",
+          "file": "08",
+          "w": 2000,
+          "h": 1399
+        },
+        {
+          "file": "07",
           "w": 2000,
           "h": 1332
         },
@@ -1817,14 +1856,25 @@
           "file": "17",
           "w": 2000,
           "h": 1176
-        },
-        {
-          "file": "18",
-          "w": 1372,
-          "h": 1523
         }
       ],
       "chapters": [
+        {
+          "layout": "full",
+          "images": [
+            "05"
+          ]
+        },
+        {
+          "layout": "full",
+          "title": "Graceful welcome",
+          "text": [
+            "An elegantly designed reception combines refined materials, soft lighting and balanced proportions to evoke warmth, sophistication and effortless hospitality."
+          ],
+          "images": [
+            "06"
+          ]
+        },
         {
           "layout": "feature",
           "title": "Elegant greeting",
@@ -1832,41 +1882,28 @@
             "Warm, woody tones and a comfortable lounge."
           ],
           "images": [
+            "03",
             "01",
-            "02",
-            "03"
+            "02"
           ]
         },
         {
           "layout": "collage",
           "align": "right",
-          "title": "Graceful welcome",
-          "text": [
-            "An elegantly designed reception combines refined materials, soft lighting and balanced proportions to evoke warmth, sophistication and effortless hospitality."
-          ],
-          "images": [
-            "04",
-            "05",
-            "06"
-          ]
-        },
-        {
-          "layout": "collage",
           "title": "Royal Exclusive Suite",
           "text": [
             "Embodying refined luxury with generous proportions, bespoke furnishings and curated details. Bathed in natural sunlight, it features warm tones and rich textures, creating a serene and elegant atmosphere."
           ],
           "images": [
-            "07",
-            "08",
+            "11",
             "09",
             "10",
-            "11"
+            "08",
+            "07"
           ]
         },
         {
-          "layout": "collage",
-          "align": "right",
+          "layout": "feature",
           "title": "Bedrooms",
           "text": [
             "Crafted with the utmost care for comfort and style, this bedroom seamlessly blends contemporary design with a warm and inviting ambiance."
@@ -1879,6 +1916,7 @@
         },
         {
           "layout": "collage",
+          "align": "right",
           "title": "Open serenity",
           "text": [
             "A sunlit sundeck designed for relaxation, offering expansive views and a calm, airy atmosphere."
@@ -2484,6 +2522,857 @@
           "images": [
             "11",
             "12"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "stella-mauritius",
+      "title": "Stella Mauritius",
+      "category": "Hospitality",
+      "tagline": "An exclusive escape",
+      "year": "",
+      "city": "",
+      "country": "Mauritius",
+      "area": "",
+      "color": "#c7c3b8",
+      "summary": "A private hotel in a serene, secluded setting, with minimalist interiors and views framed by expansive glass.",
+      "brief": "Located in a serene, secluded setting, this private hotel offers an intimate escape with meticulously designed interiors.",
+      "concept": "Minimalist luxury: custom-designed furniture, soft neutral tones and rich textures that evoke warmth and comfort.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 741
+        },
+        {
+          "file": "02",
+          "w": 2000,
+          "h": 1001
+        },
+        {
+          "file": "03",
+          "w": 1897,
+          "h": 1581
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "05",
+          "w": 1494,
+          "h": 1494
+        },
+        {
+          "file": "06",
+          "w": 1494,
+          "h": 1494
+        },
+        {
+          "file": "07",
+          "w": 1494,
+          "h": 1494
+        },
+        {
+          "file": "08",
+          "w": 2000,
+          "h": 1692
+        },
+        {
+          "file": "09",
+          "w": 1503,
+          "h": 1169
+        },
+        {
+          "file": "10",
+          "w": 1503,
+          "h": 1622
+        },
+        {
+          "file": "11",
+          "w": 1553,
+          "h": 712
+        },
+        {
+          "file": "12",
+          "w": 2000,
+          "h": 1113
+        },
+        {
+          "file": "13",
+          "w": 1450,
+          "h": 713
+        },
+        {
+          "file": "14",
+          "w": 2000,
+          "h": 1393
+        },
+        {
+          "file": "15",
+          "w": 1663,
+          "h": 1188
+        },
+        {
+          "file": "16",
+          "w": 2000,
+          "h": 1574
+        },
+        {
+          "file": "17",
+          "w": 2000,
+          "h": 1669
+        },
+        {
+          "file": "18",
+          "w": 2000,
+          "h": 1664
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "full",
+          "images": [
+            "02"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Mastery of private escapes",
+          "text": [
+            "Located in a serene, secluded setting, this private hotel offers an intimate escape with meticulously designed interiors.",
+            "The architecture blends seamlessly with its natural surroundings, featuring expansive glass windows that frame breathtaking views while maintaining complete privacy. Inside, minimalist luxury takes center stage, with custom-designed furniture, soft neutral tones, and rich textures that evoke warmth and comfort."
+          ],
+          "images": [
+            "03",
+            "04"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "text": [
+            "A retreat where comfort meets serenity."
+          ],
+          "images": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "layout": "collage",
+          "images": [
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "title": "Calm and inviting",
+          "text": [
+            "This living room embraces simplicity with neutral tones and timeless design."
+          ],
+          "images": [
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
+            "14"
+          ]
+        },
+        {
+          "layout": "feature",
+          "images": [
+            "15",
+            "16"
+          ]
+        },
+        {
+          "layout": "dark",
+          "title": "Thoughtful design & details",
+          "text": [
+            "Beautifully crafted, where every detail reflects comfort and refined design."
+          ],
+          "images": [
+            "17",
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ks-sp",
+      "title": "KS•SP",
+      "category": "Residential",
+      "tagline": "Stone Park",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#d4cabf",
+      "summary": "Geometric floors, oak and soft stone in a calm family home at Stone Park.",
+      "brief": "A home at Stone Park built around oak, stone and geometric floors.",
+      "concept": "Geometric floors grounded by oak, with the tub as the centrepiece of the bathroom.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1125
+        },
+        {
+          "file": "02",
+          "w": 2000,
+          "h": 1440
+        },
+        {
+          "file": "03",
+          "w": 2000,
+          "h": 1660
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 1852
+        },
+        {
+          "file": "05",
+          "w": 2000,
+          "h": 1348
+        },
+        {
+          "file": "06",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "07",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "08",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "09",
+          "w": 2000,
+          "h": 1417
+        },
+        {
+          "file": "10",
+          "w": 2000,
+          "h": 1539
+        },
+        {
+          "file": "11",
+          "w": 2000,
+          "h": 1825
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "collage",
+          "title": "Geometric floors, grounded by oak",
+          "images": [
+            "02",
+            "03"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "images": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "layout": "full",
+          "title": "The tub as the centerpiece",
+          "images": [
+            "06"
+          ]
+        },
+        {
+          "layout": "collage",
+          "images": [
+            "07",
+            "08",
+            "09"
+          ]
+        },
+        {
+          "layout": "dark",
+          "images": [
+            "10",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kn-sp",
+      "title": "KN•SP",
+      "category": "Residential",
+      "tagline": "Stone Park",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#d2c7ba",
+      "summary": "Two expressions of home at Stone Park, from curved ironwork to stone steps.",
+      "brief": "Two expressions of home at Stone Park.",
+      "concept": "Curved ironwork and stone steps, with classic and softer rooms side by side.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1181
+        },
+        {
+          "file": "02",
+          "w": 1499,
+          "h": 2000
+        },
+        {
+          "file": "03",
+          "w": 2000,
+          "h": 1500
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 1369
+        },
+        {
+          "file": "05",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "06",
+          "w": 2000,
+          "h": 1817
+        },
+        {
+          "file": "07",
+          "w": 2000,
+          "h": 1168
+        },
+        {
+          "file": "08",
+          "w": 2000,
+          "h": 1500
+        },
+        {
+          "file": "09",
+          "w": 2000,
+          "h": 1409
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "feature",
+          "images": [
+            "02",
+            "03"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "Two expressions of home",
+          "images": [
+            "04",
+            "05"
+          ]
+        },
+        {
+          "layout": "feature",
+          "images": [
+            "06",
+            "07",
+            "08"
+          ]
+        },
+        {
+          "layout": "full",
+          "title": "Curved ironwork and stone steps",
+          "images": [
+            "09"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ml-d5",
+      "title": "ML•D5",
+      "category": "Residential",
+      "tagline": "District 5",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#b9b2a5",
+      "summary": "Classical arches reinterpreted in reeded glass, with terrazzo in soft tones.",
+      "brief": "Classical arches reinterpreted in reeded glass.",
+      "concept": "Arched wardrobes, fluted walls, custom bedside tables and terrazzo in soft tones.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 1194
+        },
+        {
+          "file": "02",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "03",
+          "w": 2000,
+          "h": 1332
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 1332
+        },
+        {
+          "file": "05",
+          "w": 2000,
+          "h": 1937
+        },
+        {
+          "file": "06",
+          "w": 1576,
+          "h": 2000
+        },
+        {
+          "file": "07",
+          "w": 2000,
+          "h": 1332
+        },
+        {
+          "file": "08",
+          "w": 2000,
+          "h": 1332
+        },
+        {
+          "file": "09",
+          "w": 1602,
+          "h": 2000
+        },
+        {
+          "file": "10",
+          "w": 1906,
+          "h": 2000
+        },
+        {
+          "file": "11",
+          "w": 2000,
+          "h": 959
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "feature",
+          "text": [
+            "Classical arches reinterpreted in reeded glass."
+          ],
+          "images": [
+            "02",
+            "03",
+            "04"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "images": [
+            "05",
+            "06"
+          ]
+        },
+        {
+          "layout": "full",
+          "images": [
+            "07"
+          ]
+        },
+        {
+          "layout": "collage",
+          "title": "Terrazzo in soft tones",
+          "images": [
+            "08",
+            "09"
+          ]
+        },
+        {
+          "layout": "dark",
+          "title": "Bedroom details",
+          "text": [
+            "Arched wardrobes, fluted walls and custom bedside tables."
+          ],
+          "images": [
+            "10",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "taj-sultan",
+      "title": "Taj Sultan",
+      "category": "Residential",
+      "tagline": "A slower way of living",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#b4a99b",
+      "summary": "A low-lit home with rust accents, mirrored dressing rooms and gardens rooted in nature.",
+      "brief": "A slower way of living rooted in nature.",
+      "concept": "A low-lit setting with rust accents bringing depth to the living area, and sheer layers that bring movement into the room.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "02",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "03",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "04",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "05",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "06",
+          "w": 2000,
+          "h": 1815
+        },
+        {
+          "file": "07",
+          "w": 2000,
+          "h": 1815
+        },
+        {
+          "file": "08",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "09",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "10",
+          "w": 2000,
+          "h": 1539
+        },
+        {
+          "file": "11",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "12",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "13",
+          "w": 2000,
+          "h": 2000
+        },
+        {
+          "file": "14",
+          "w": 1602,
+          "h": 2000
+        },
+        {
+          "file": "15",
+          "w": 1602,
+          "h": 2000
+        },
+        {
+          "file": "16",
+          "w": 1602,
+          "h": 2000
+        },
+        {
+          "file": "17",
+          "w": 2000,
+          "h": 1333
+        },
+        {
+          "file": "18",
+          "w": 2000,
+          "h": 1333
+        },
+        {
+          "file": "19",
+          "w": 2000,
+          "h": 1175
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "full",
+          "title": "Thoughtful design and details",
+          "images": [
+            "02"
+          ]
+        },
+        {
+          "layout": "feature",
+          "images": [
+            "03",
+            "04"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "title": "A low-lit setting",
+          "text": [
+            "Rust accents bringing depth to the living area."
+          ],
+          "images": [
+            "05",
+            "06",
+            "07"
+          ]
+        },
+        {
+          "layout": "collage",
+          "text": [
+            "A mirrored dressing room and a master suite."
+          ],
+          "images": [
+            "08",
+            "09",
+            "10"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "title": "Sheer layers bring movement into the room",
+          "images": [
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "layout": "collage",
+          "images": [
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "layout": "feature",
+          "align": "right",
+          "title": "A slower way of living",
+          "text": [
+            "Rooted in nature."
+          ],
+          "images": [
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "june-sodic",
+      "title": "June Sodic",
+      "category": "Residential",
+      "tagline": "Earthy tones, patterned tiles",
+      "year": "",
+      "city": "",
+      "country": "",
+      "area": "",
+      "color": "#d1c4b7",
+      "summary": "A warm, minimal Moroccan-inspired home of earthy textures, handcrafted ceramics and patterned tiles.",
+      "brief": "A warm, minimal Moroccan-inspired living space.",
+      "concept": "Earthy textures, handcrafted ceramics and soft neutral tones, with patterned tiles and brass details.",
+      "outcome": "",
+      "images": [
+        {
+          "file": "01",
+          "w": 1897,
+          "h": 2000
+        },
+        {
+          "file": "02",
+          "w": 1225,
+          "h": 2000
+        },
+        {
+          "file": "03",
+          "w": 1482,
+          "h": 1744
+        },
+        {
+          "file": "04",
+          "w": 1704,
+          "h": 2000
+        },
+        {
+          "file": "05",
+          "w": 1332,
+          "h": 1403
+        },
+        {
+          "file": "06",
+          "w": 1394,
+          "h": 1303
+        },
+        {
+          "file": "07",
+          "w": 1960,
+          "h": 1949
+        },
+        {
+          "file": "08",
+          "w": 1501,
+          "h": 1877
+        },
+        {
+          "file": "09",
+          "w": 2000,
+          "h": 1374
+        },
+        {
+          "file": "10",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "11",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "12",
+          "w": 2000,
+          "h": 1334
+        },
+        {
+          "file": "13",
+          "w": 1600,
+          "h": 2000
+        },
+        {
+          "file": "14",
+          "w": 1667,
+          "h": 2000
+        },
+        {
+          "file": "15",
+          "w": 1600,
+          "h": 2000
+        },
+        {
+          "file": "16",
+          "w": 1600,
+          "h": 2000
+        },
+        {
+          "file": "17",
+          "w": 1515,
+          "h": 2000
+        }
+      ],
+      "chapters": [
+        {
+          "layout": "collage",
+          "title": "Staircase illuminated by jewel-like chandeliers",
+          "images": [
+            "02",
+            "03"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "text": [
+            "A warm, minimal Moroccan-inspired living space blending earthy textures, handcrafted ceramics and soft neutral tones, designed to feel calm, authentic and effortlessly elegant."
+          ],
+          "images": [
+            "04",
+            "05",
+            "06"
+          ]
+        },
+        {
+          "layout": "feature",
+          "images": [
+            "07",
+            "08",
+            "09"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "A bedroom with wooden shutters and patterns",
+          "images": [
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "layout": "feature",
+          "images": [
+            "13",
+            "14"
+          ]
+        },
+        {
+          "layout": "collage",
+          "align": "right",
+          "title": "Earthy tones, patterned tiles and brass details",
+          "images": [
+            "15",
+            "16",
+            "17"
           ]
         }
       ]
