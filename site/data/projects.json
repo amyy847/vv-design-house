@@ -1685,8 +1685,9 @@
           ]
         },
         {
-          "layout": "quote",
-          "quote": "Double height living space.",
+          "layout": "feature",
+          "align": "right",
+          "title": "Double height living space.",
           "images": [
             "03"
           ]
