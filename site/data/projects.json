@@ -3452,6 +3452,7 @@
         {
           "layout": "collage",
           "align": "right",
+          "title": "Moroccan-inspired living",
           "text": [
             "A warm, minimal Moroccan-inspired living space blending earthy textures, handcrafted ceramics and soft neutral tones, designed to feel calm, authentic and effortlessly elegant."
           ],
@@ -3463,6 +3464,10 @@
         },
         {
           "layout": "feature",
+          "title": "Handcrafted ceramics",
+          "text": [
+            "A wall of hand-painted plates above the dining table."
+          ],
           "images": [
             "07",
             "08",
@@ -3481,6 +3486,7 @@
         },
         {
           "layout": "feature",
+          "title": "Patterned tiles, arched mirrors",
           "images": [
             "13",
             "14"
