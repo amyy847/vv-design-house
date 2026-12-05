@@ -2357,6 +2357,7 @@
         },
         {
           "layout": "full",
+          "title": "Dining along the Nile",
           "text": [
             "A refined dining space where elegant interiors and a warm ambiance come together to complement the journey along the Nile."
           ],
@@ -2367,13 +2368,17 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Set for the evening",
+          "text": [
+            "Slender columns, planted banquettes and tailored seating for an intimate dinner on the river."
+          ],
           "images": [
             "06",
             "07"
           ]
         },
         {
-          "layout": "full",
+          "layout": "quote",
           "title": "Elegance in every passage",
           "text": [
             "Refined corridors designed to create a seamless flow throughout the cruise, where warm materials, soft lighting, and thoughtful details enhance the journey."
@@ -2407,6 +2412,7 @@
         },
         {
           "layout": "feature",
+          "title": "Wellness on board",
           "text": [
             "A tranquil space designed for restoration and rejuvenation, where wellness, comfort, and refined details come together to create a calm escape."
           ],
