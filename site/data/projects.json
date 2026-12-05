@@ -5,7 +5,7 @@
       "title": "Soleil",
       "category": "Hospitality",
       "tagline": "Opulent waterside getaway",
-      "cover": "16",
+      "cover": "01",
       "year": "",
       "city": "",
       "country": "",
@@ -156,6 +156,16 @@
       ],
       "chapters": [
         {
+          "layout": "full",
+          "title": "An atmosphere of opulence",
+          "text": [
+            "Step into a sanctuary of warmth, adorned with sleek marble surfaces, ambient golden lighting and plush relaxation lounges."
+          ],
+          "images": [
+            "16"
+          ]
+        },
+        {
           "layout": "feature",
           "title": "A historic river voyage",
           "text": [
@@ -165,16 +175,6 @@
             "17",
             "03",
             "02"
-          ]
-        },
-        {
-          "layout": "full",
-          "title": "An atmosphere of opulence",
-          "text": [
-            "Step into a sanctuary of warmth, adorned with sleek marble surfaces, ambient golden lighting and plush relaxation lounges."
-          ],
-          "images": [
-            "01"
           ]
         },
         {
