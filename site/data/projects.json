@@ -3097,6 +3097,7 @@
       "chapters": [
         {
           "layout": "feature",
+          "title": "Arches, reinterpreted",
           "text": [
             "Classical arches reinterpreted in reeded glass."
           ],
@@ -3109,6 +3110,10 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Marble and botanicals",
+          "text": [
+            "A marble kitchen and a powder room wrapped in tropical green."
+          ],
           "images": [
             "05",
             "06"
@@ -3116,6 +3121,10 @@
         },
         {
           "layout": "full",
+          "title": "A floral backdrop",
+          "text": [
+            "Floral panels behind a soft upholstered bed."
+          ],
           "images": [
             "07"
           ]
