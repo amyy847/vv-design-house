@@ -2059,19 +2059,24 @@
       ],
       "chapters": [
         {
+          "layout": "full",
+          "title": "An arrival framed in stone",
+          "text": [
+            "Rough stone and tropical greenery set the tone from the very first step."
+          ],
+          "images": [
+            "04"
+          ]
+        },
+        {
           "layout": "collage",
+          "title": "Between lagoon and sand",
           "text": [
             "Set against the stunning backdrop of turquoise lagoons and golden sandy beaches, this five-star hotel in Mauritius offers a world-class retreat where luxury and natural beauty seamlessly blend."
           ],
           "images": [
             "02",
             "03"
-          ]
-        },
-        {
-          "layout": "full",
-          "images": [
-            "04"
           ]
         },
         {
@@ -2103,14 +2108,19 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Island textures",
+          "text": [
+            "Rattan, driftwood and ocean blues bring the island indoors."
+          ],
           "images": [
+            "14",
             "12",
-            "13",
-            "14"
+            "13"
           ]
         },
         {
           "layout": "collage",
+          "title": "Dining by the ocean",
           "text": [
             "A restaurant that features light and natural decor with ocean views and a relaxed atmosphere. Designed to mimic the soft waves and warm breeze, created for a serene experience."
           ],
