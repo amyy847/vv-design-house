@@ -3263,7 +3263,8 @@
       ],
       "chapters": [
         {
-          "layout": "full",
+          "layout": "feature",
+          "align": "right",
           "title": "Thoughtful design and details",
           "images": [
             "02"
@@ -3271,6 +3272,10 @@
         },
         {
           "layout": "feature",
+          "title": "Curated walls",
+          "text": [
+            "Art and open shelving bring character to quiet spaces."
+          ],
           "images": [
             "03",
             "04"
@@ -3312,6 +3317,7 @@
         },
         {
           "layout": "feature",
+          "title": "Stone and timber",
           "images": [
             "14",
             "15",
