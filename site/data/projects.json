@@ -2196,6 +2196,7 @@
       "chapters": [
         {
           "layout": "full",
+          "title": "On the water’s edge",
           "text": [
             "Featuring spacious rooms with stunning ocean views, world-class amenities, and direct access to pristine beaches."
           ],
@@ -2205,6 +2206,7 @@
         },
         {
           "layout": "collage",
+          "title": "Designed with the coast in mind",
           "text": [
             "Nestled along the breathtaking coastline, this boutique hotel is designed with modern elegance and sustainability in mind."
           ],
@@ -2227,12 +2229,17 @@
         },
         {
           "layout": "full",
+          "title": "A crafted entrance",
+          "text": [
+            "A carved timber door set in stone, opening onto lush tropical greenery."
+          ],
           "images": [
             "07"
           ]
         },
         {
           "layout": "dark",
+          "title": "Premium services & amenities",
           "text": [
             "A hotel offering a comprehensive range of premium services and amenities, carefully designed to elevate every aspect of one’s stay.",
             "A variety of exciting activities awaits to make one’s stay memorable. This boutique hotel features nature trails, cozy lounge areas as well as spa services."
