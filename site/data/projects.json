@@ -862,7 +862,7 @@
       ],
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Bringing luxury and relaxation together on the water",
           "images": [
             "03",
@@ -910,12 +910,19 @@
         },
         {
           "layout": "full",
+          "title": "A view from every corner",
+          "text": [
+            "A dark stone vanity set against floor-to-ceiling glass and the river beyond."
+          ],
           "images": [
             "22"
           ]
         },
         {
           "layout": "feature",
+          "text": [
+            "Soft whites and warm timber, opening onto uninterrupted river views."
+          ],
           "images": [
             "21",
             "18"
@@ -949,6 +956,10 @@
         },
         {
           "layout": "dark",
+          "title": "Evenings on deck",
+          "text": [
+            "Shaded lounges that come alive as the sun sets over the Nile."
+          ],
           "images": [
             "24",
             "25"
