@@ -210,8 +210,9 @@
           ]
         },
         {
-          "layout": "quote",
-          "quote": "The art of creating a deep sense of tranquility.",
+          "layout": "feature",
+          "align": "right",
+          "title": "The art of creating a deep sense of tranquility.",
           "images": [
             "15"
           ]
@@ -1907,7 +1908,8 @@
           ]
         },
         {
-          "layout": "quote",
+          "layout": "feature",
+          "align": "right",
           "title": "Graceful welcome",
           "text": [
             "An elegantly designed reception combines refined materials, soft lighting and balanced proportions to evoke warmth, sophistication and effortless hospitality."
@@ -2400,7 +2402,7 @@
           ]
         },
         {
-          "layout": "quote",
+          "layout": "feature",
           "title": "Elegance in every passage",
           "text": [
             "Refined corridors designed to create a seamless flow throughout the cruise, where warm materials, soft lighting, and thoughtful details enhance the journey."
