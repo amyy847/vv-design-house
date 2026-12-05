@@ -89,6 +89,7 @@ function render(p, next) {
       </div>
     </a>` : ''}
     <div class="pmore wrap"><a class="btn" href="/projects">More projects ${arrow}</a></div>`;
+  main.classList.toggle('is-calm', Boolean(p.calm));
   if (photosOnly) watchEssay(p, photoButton);
 
   // Projects without chapters yet: text blocks, the spaces list and an even gallery of every photo.
@@ -196,7 +197,11 @@ function watchEssay(p, photoButton) {
 // lines of text with the photos that belong together. `align: "right"` mirrors the layout.
 function chapter(c, p, at, photoButton) {
   const flip = c.align === 'right' ? ' is-flipped' : '';
-  const photo = (file, sizes) => `<figure class="chapter__photo" data-reveal>${photoButton(at(file), sizes)}</figure>`;
+  const photo = (file, sizes) => {
+    const im = p.images[at(file)];
+    const tall = im && im.h / im.w > 1.25 ? ' chapter__photo--tall' : '';
+    return `<figure class="chapter__photo${tall}" data-reveal>${photoButton(at(file), sizes)}</figure>`;
+  };
   const text = c.title || c.text ? `
     <div class="chapter__text" data-reveal>
       ${c.title ? `<h2 class="chapter__title">${c.title}</h2>` : ''}
