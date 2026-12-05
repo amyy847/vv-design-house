@@ -261,6 +261,8 @@
 .feature__side { display: grid; gap: clamp(28px, 3vw, 48px); }
 .feature__smalls { display: grid; gap: clamp(12px, 1.6vw, 24px); max-width: 420px; }
 .feature__smalls--0 { display: none; }
+/* A feature block with a single photo: its text stays in view beside the photo until the photo has scrolled past. */
+.chapter--solo .feature__side { position: sticky; top: calc(var(--header-h) + 32px); }
 
 .chapter--full .chapter__photo { margin-inline: var(--gutter); }
 
@@ -335,6 +337,7 @@
   .chapter--feature.is-flipped > .chapter__photo,
   .chapter--quote.is-flipped > .chapter__photo { order: 0; }
   .feature__smalls { grid-template-columns: 1fr 1fr; max-width: none; }
+  .chapter--solo .feature__side { position: static; }
   .chapter--grid { gap: 10px; }
 }
 

@@ -1485,6 +1485,9 @@
         {
           "layout": "feature",
           "title": "Sun-soaked, relaxed living",
+          "text": [
+            "Pool, terrace and garden, made for the outdoors."
+          ],
           "images": [
             "01",
             "03",
@@ -1494,6 +1497,10 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Symmetry, framed",
+          "text": [
+            "Mirrors and lines in perfect balance."
+          ],
           "images": [
             "09",
             "07"
@@ -1512,8 +1519,9 @@
           ]
         },
         {
-          "layout": "quote",
-          "quote": "Glass, stone & brass.",
+          "layout": "feature",
+          "align": "right",
+          "title": "Glass, stone & brass.",
           "images": [
             "12"
           ]
