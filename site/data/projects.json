@@ -1519,8 +1519,9 @@
           ]
         },
         {
-          "layout": "quote",
-          "quote": "Glass, stone & brass.",
+          "layout": "feature",
+          "align": "right",
+          "title": "Glass, stone & brass.",
           "images": [
             "12"
           ]
