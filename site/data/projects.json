@@ -2502,7 +2502,7 @@
       ],
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Graceful arrival",
           "text": [
             "Reception extending the welcome you truly deserve.",
@@ -2515,6 +2515,7 @@
         },
         {
           "layout": "full",
+          "title": "A grounded lobby",
           "text": [
             "Earthy tones were thoughtfully added to create a grounded, naturally refined ambiance within the lobby."
           ],
@@ -2548,6 +2549,7 @@
         },
         {
           "layout": "full",
+          "title": "An intimate restaurant",
           "text": [
             "A cozy restaurant offering a warm, intimate setting paired with thoughtfully crafted cuisine for a relaxed dining experience."
           ],
@@ -2557,6 +2559,7 @@
         },
         {
           "layout": "dark",
+          "title": "Open-air leisure",
           "text": [
             "A thoughtfully designed sundeck offering open views, relaxed seating, and a serene atmosphere for leisure and escape."
           ],
