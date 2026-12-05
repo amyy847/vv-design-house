@@ -2866,8 +2866,11 @@
       ],
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "Geometric floors, grounded by oak",
+          "text": [
+            "Black-and-white floors meet warm oak and arched doorways."
+          ],
           "images": [
             "02",
             "03"
@@ -2876,13 +2879,17 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Warm accents",
+          "text": [
+            "Rust-toned armchairs against soft white walls."
+          ],
           "images": [
             "04",
             "05"
           ]
         },
         {
-          "layout": "full",
+          "layout": "feature",
           "title": "The tub as the centerpiece",
           "images": [
             "06"
@@ -2890,6 +2897,11 @@
         },
         {
           "layout": "feature",
+          "align": "right",
+          "title": "Quiet bedrooms",
+          "text": [
+            "Timber beams, soft linen, pale neutrals."
+          ],
           "images": [
             "07",
             "08",
@@ -2898,6 +2910,7 @@
         },
         {
           "layout": "dark",
+          "title": "Calm, layered, light.",
           "images": [
             "10",
             "11"
