@@ -1177,6 +1177,10 @@
       "chapters": [
         {
           "layout": "feature",
+          "title": "Classic, reimagined",
+          "text": [
+            "Chequered marble, crystal chandeliers and framed art."
+          ],
           "images": [
             "06",
             "07",
@@ -1196,7 +1200,11 @@
           ]
         },
         {
-          "layout": "dark",
+          "layout": "collage",
+          "title": "A bold powder room",
+          "text": [
+            "Deep burgundy walls over a chequered floor."
+          ],
           "images": [
             "04",
             "03"
