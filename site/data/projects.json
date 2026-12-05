@@ -497,6 +497,7 @@
       "color": "#cac0ad",
       "tagline": "A quiet balance of texture, light and proportion",
       "cover": "02",
+      "calm": true,
       "summary": "Oak, soft curves and filtered light in muted, warm tones.",
       "spaces": [
         {
@@ -530,16 +531,14 @@
       ],
       "chapters": [
         {
-          "layout": "feature",
+          "layout": "collage",
+          "title": "A sculpted staircase, washed in daylight",
+          "text": [
+            "Oak shelves set into soft arches."
+          ],
           "images": [
             "01",
-            "03"
-          ]
-        },
-        {
-          "layout": "feature",
-          "align": "right",
-          "images": [
+            "03",
             "06",
             "05",
             "04"
@@ -556,7 +555,9 @@
           ]
         },
         {
-          "layout": "full",
+          "layout": "feature",
+          "align": "right",
+          "title": "Soft light. Honest materials.",
           "images": [
             "08"
           ]
@@ -564,21 +565,19 @@
         {
           "layout": "collage",
           "title": "Filtered light, muted tones",
+          "text": [
+            "Timber beams and layered neutrals."
+          ],
           "images": [
             "09",
-            "10"
-          ]
-        },
-        {
-          "layout": "feature",
-          "align": "right",
-          "images": [
+            "10",
             "11",
             "12"
           ]
         },
         {
           "layout": "collage",
+          "align": "right",
           "title": "Olive stone, warm neutrals",
           "images": [
             "15",
@@ -587,12 +586,17 @@
         },
         {
           "layout": "full",
+          "title": "A quiet balance of texture, light and proportion",
           "images": [
             "13"
           ]
         },
         {
-          "layout": "grid",
+          "layout": "collage",
+          "title": "Crafted details",
+          "text": [
+            "Carved timber, handmade ceramics and natural grain."
+          ],
           "images": [
             "17",
             "18",
@@ -601,49 +605,42 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
+          "title": "A bedroom suite with its own vanity",
+          "text": [
+            "Soft curves, carried into the bathroom."
+          ],
           "images": [
             "21",
-            "20"
-          ]
-        },
-        {
-          "layout": "collage",
-          "title": "A bedroom suite with its own vanity",
-          "images": [
+            "20",
             "24",
             "23"
           ]
         },
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "collage",
+          "text": [
+            "Sage linen, woven cane, warm oak."
+          ],
           "images": [
             "22",
             "25",
-            "26"
-          ]
-        },
-        {
-          "layout": "feature",
-          "images": [
+            "26",
             "28",
             "27"
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
+          "title": "Contrasting tiles",
+          "text": [
+            "Timber and glass, in quiet balance."
+          ],
           "images": [
             "29",
-            "30"
-          ]
-        },
-        {
-          "layout": "feature",
-          "title": "Contrasting tiles",
-          "images": [
+            "30",
             "32",
             "31",
             "33"
@@ -651,7 +648,6 @@
         },
         {
           "layout": "collage",
-          "align": "right",
           "title": "A softer perspective",
           "text": [
             "A headboard framed by rich wood panelling and muted sage accents."
@@ -663,6 +659,7 @@
         },
         {
           "layout": "collage",
+          "align": "right",
           "title": "Designed for shared stays",
           "images": [
             "36",
@@ -672,16 +669,10 @@
           ]
         },
         {
-          "layout": "full",
+          "layout": "feature",
           "title": "Deep blue tiles",
           "images": [
             "40"
-          ]
-        },
-        {
-          "layout": "full",
-          "images": [
-            "41"
           ]
         },
         {
@@ -689,9 +680,11 @@
           "align": "right",
           "title": "An open terrace",
           "text": [
+            "Shade, greenery and soft pink tones.",
             "Surrounded by greenery."
           ],
           "images": [
+            "41",
             "42",
             "43"
           ]
