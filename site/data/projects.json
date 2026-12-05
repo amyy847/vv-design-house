@@ -5,6 +5,7 @@
       "title": "Soleil",
       "category": "Hospitality",
       "tagline": "Opulent waterside getaway",
+      "cover": "16",
       "year": "",
       "city": "",
       "country": "",
@@ -155,31 +156,30 @@
       ],
       "chapters": [
         {
-          "layout": "collage",
+          "layout": "feature",
           "title": "A historic river voyage",
           "text": [
             "A project that exudes a blend of luxury and ancient charm, with rich, warm hues reflecting the golden sands and deep blues of the Nile."
           ],
           "images": [
+            "17",
             "03",
             "02"
           ]
         },
         {
-          "layout": "collage",
-          "align": "right",
+          "layout": "full",
           "title": "An atmosphere of opulence",
           "text": [
             "Step into a sanctuary of warmth, adorned with sleek marble surfaces, ambient golden lighting and plush relaxation lounges."
           ],
           "images": [
-            "16",
             "01"
           ]
         },
         {
           "layout": "feature",
-          "title": "The suites",
+          "align": "right",
           "text": [
             "Elegantly designed for relaxation and style, each bedroom blends modern aesthetics with a cosy and inviting ambiance."
           ],
@@ -221,7 +221,6 @@
         },
         {
           "layout": "feature",
-          "align": "right",
           "images": [
             "05",
             "06"
@@ -229,6 +228,7 @@
         },
         {
           "layout": "feature",
+          "align": "right",
           "title": "The rooftop",
           "text": [
             "A rooftop that defines innovative design and functional elegance, designed to elevate the guest experience, with open, airy spaces and panoramic views.",
@@ -529,7 +529,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "align": "right",
           "images": [
             "06",
@@ -609,7 +609,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "align": "right",
           "images": [
             "22",
@@ -966,7 +966,7 @@
       "country": "",
       "area": "",
       "color": "#d1b9a6",
-      "summary": "Nature meets sophistication, from the sundeck to the lobby bar.",
+      "summary": "A project that combines nature with sophistication.",
       "brief": "A project that combines nature with sophistication.",
       "concept": "Warm wood finishes, marble accents, soft lighting and lush greenery come together in calm, refined spaces.",
       "outcome": "",
@@ -1074,7 +1074,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "align": "right",
           "images": [
             "04",
@@ -1094,9 +1094,8 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "align": "right",
-          "title": "The suites",
           "images": [
             "08",
             "07",
@@ -1395,8 +1394,8 @@
         },
         {
           "file": "09",
-          "w": 1188,
-          "h": 1485
+          "w": 1166,
+          "h": 1463
         },
         {
           "file": "07",
@@ -1420,8 +1419,8 @@
         },
         {
           "file": "12",
-          "w": 1172,
-          "h": 1188
+          "w": 1150,
+          "h": 1166
         },
         {
           "file": "05",
@@ -1442,46 +1441,31 @@
       "quote": "Glass, stone & brass.",
       "chapters": [
         {
-          "layout": "full",
-          "images": [
-            "01"
-          ]
-        },
-        {
-          "layout": "full",
+          "layout": "feature",
           "title": "Sun-soaked, relaxed living",
           "images": [
-            "03"
-          ]
-        },
-        {
-          "layout": "full",
-          "images": [
+            "01",
+            "03",
             "04"
           ]
         },
         {
           "layout": "feature",
+          "align": "right",
           "images": [
             "09",
             "07"
           ]
         },
         {
-          "layout": "collage",
-          "align": "right",
+          "layout": "feature",
           "title": "Marble richness",
           "text": [
             "Softened by symmetry."
           ],
           "images": [
             "10",
-            "11"
-          ]
-        },
-        {
-          "layout": "full",
-          "images": [
+            "11",
             "08"
           ]
         },
@@ -1622,7 +1606,7 @@
       "title": "Paradise Katameya",
       "color": "#cfc9bf",
       "tagline": "Blending sculptural design with nature",
-      "summary": "A home built around a double-height living space, framed in water and light.",
+      "summary": "Blending sculptural design with nature.",
       "quote": "Warm timber. Soft stone. Seamless transitions.",
       "spaces": [
         {
@@ -1684,7 +1668,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "images": [
             "12",
             "11",
@@ -1741,7 +1725,7 @@
       "country": "",
       "area": "",
       "color": "#dcd3c6",
-      "summary": "Warm woods, rich textures and sunlit decks framed by the horizon.",
+      "summary": "A cultural experience.",
       "brief": "",
       "concept": "Refined materials, soft lighting and balanced proportions that evoke warmth, sophistication and effortless hospitality.",
       "outcome": "",
@@ -1879,12 +1863,12 @@
           "layout": "feature",
           "title": "Elegant greeting",
           "text": [
-            "Warm, woody tones and a comfortable lounge."
+            "Warm woody tones and a comfy lounge."
           ],
           "images": [
-            "03",
             "01",
-            "02"
+            "02",
+            "03"
           ]
         },
         {
@@ -1904,7 +1888,6 @@
         },
         {
           "layout": "feature",
-          "title": "Bedrooms",
           "text": [
             "Crafted with the utmost care for comfort and style, this bedroom seamlessly blends contemporary design with a warm and inviting ambiance."
           ],
@@ -2226,7 +2209,7 @@
       "country": "",
       "area": "",
       "color": "#c3b9af",
-      "summary": "Warm materials and refined details along the Nile, from the reception to the spa.",
+      "summary": "The reception sets the tone for the journey, combining warm materials, refined details, and an inviting atmosphere.",
       "brief": "The reception sets the tone for the journey, combining warm materials, refined details, and an inviting atmosphere to create a memorable first impression.",
       "concept": "Warm tones, elegant materials and soft lighting, with thoughtful details that enhance the journey.",
       "outcome": "",
@@ -2393,7 +2376,7 @@
       "country": "",
       "area": "",
       "color": "#c8bcb0",
-      "summary": "A calm, earthy cruise interior with sea views, from the reception to the sundeck.",
+      "summary": "Reception extending the welcome you truly deserve.",
       "brief": "A warm, refined design to welcome guests with effortless elegance.",
       "concept": "Earthy tones were thoughtfully added to create a grounded, naturally refined ambiance.",
       "outcome": "",
@@ -2664,7 +2647,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "images": [
             "08",
             "09",
@@ -2720,9 +2703,9 @@
       "country": "",
       "area": "",
       "color": "#d4cabf",
-      "summary": "Geometric floors, oak and soft stone in a calm family home at Stone Park.",
-      "brief": "A home at Stone Park built around oak, stone and geometric floors.",
-      "concept": "Geometric floors grounded by oak, with the tub as the centrepiece of the bathroom.",
+      "summary": "Geometric floors, grounded by oak.",
+      "brief": "Stone Park.",
+      "concept": "The tub as the centerpiece.",
       "outcome": "",
       "images": [
         {
@@ -2743,12 +2726,12 @@
         {
           "file": "04",
           "w": 2000,
-          "h": 1852
+          "h": 1850
         },
         {
           "file": "05",
           "w": 2000,
-          "h": 1348
+          "h": 1337
         },
         {
           "file": "06",
@@ -2768,7 +2751,7 @@
         {
           "file": "09",
           "w": 2000,
-          "h": 1417
+          "h": 1411
         },
         {
           "file": "10",
@@ -2806,7 +2789,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "images": [
             "07",
             "08",
@@ -2834,7 +2817,7 @@
       "color": "#d2c7ba",
       "summary": "Two expressions of home at Stone Park, from curved ironwork to stone steps.",
       "brief": "Two expressions of home at Stone Park.",
-      "concept": "Curved ironwork and stone steps, with classic and softer rooms side by side.",
+      "concept": "Curved ironwork and stone steps.",
       "outcome": "",
       "images": [
         {
@@ -2844,13 +2827,13 @@
         },
         {
           "file": "02",
-          "w": 1499,
+          "w": 1491,
           "h": 2000
         },
         {
           "file": "03",
           "w": 2000,
-          "h": 1500
+          "h": 1493
         },
         {
           "file": "04",
@@ -2880,7 +2863,7 @@
         {
           "file": "09",
           "w": 2000,
-          "h": 1409
+          "h": 1391
         }
       ],
       "chapters": [
@@ -2959,7 +2942,7 @@
         },
         {
           "file": "06",
-          "w": 1576,
+          "w": 1571,
           "h": 2000
         },
         {
@@ -2979,13 +2962,13 @@
         },
         {
           "file": "10",
-          "w": 1906,
+          "w": 1905,
           "h": 2000
         },
         {
           "file": "11",
           "w": 2000,
-          "h": 959
+          "h": 942
         }
       ],
       "chapters": [
@@ -3045,7 +3028,7 @@
       "country": "",
       "area": "",
       "color": "#b4a99b",
-      "summary": "A low-lit home with rust accents, mirrored dressing rooms and gardens rooted in nature.",
+      "summary": "A slower way of living rooted in nature.",
       "brief": "A slower way of living rooted in nature.",
       "concept": "A low-lit setting with rust accents bringing depth to the living area, and sheer layers that bring movement into the room.",
       "outcome": "",
@@ -3196,7 +3179,7 @@
           ]
         },
         {
-          "layout": "collage",
+          "layout": "feature",
           "images": [
             "14",
             "15",
@@ -3228,9 +3211,9 @@
       "country": "",
       "area": "",
       "color": "#d1c4b7",
-      "summary": "A warm, minimal Moroccan-inspired home of earthy textures, handcrafted ceramics and patterned tiles.",
-      "brief": "A warm, minimal Moroccan-inspired living space.",
-      "concept": "Earthy textures, handcrafted ceramics and soft neutral tones, with patterned tiles and brass details.",
+      "summary": "Warm, minimal Moroccan-inspired living space blending earthy textures, handcrafted ceramics, and soft neutral tones.",
+      "brief": "Staircase illuminated by jewel-like chandeliers.",
+      "concept": "Earthy tones, patterned tiles and brass details.",
       "outcome": "",
       "images": [
         {
