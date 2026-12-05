@@ -180,6 +180,7 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Bedrooms",
           "text": [
             "Elegantly designed for relaxation and style, each bedroom blends modern aesthetics with a cosy and inviting ambiance."
           ],
@@ -192,6 +193,9 @@
         {
           "layout": "full",
           "title": "Corners of Pharaonic intricacies",
+          "text": [
+            "Ancient motifs, framed in warm timber and soft light."
+          ],
           "images": [
             "10"
           ]
@@ -215,6 +219,9 @@
         {
           "layout": "full",
           "title": "The dining experience",
+          "text": [
+            "A dining room framed by sculpted columns, where warm wood and soft light set the tone for evenings on the Nile."
+          ],
           "images": [
             "04"
           ]
