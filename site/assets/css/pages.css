@@ -93,6 +93,8 @@
   background: var(--cream-2);
 }
 .slider__item img { width: 100%; height: 100%; object-fit: cover; user-select: none; -webkit-user-drag: none; }
+.slider__open { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.slider__track.is-dragging .slider__open { cursor: grabbing; }
 .slider__bar { display: flex; align-items: center; gap: 20px; }
 .slider__progress { position: relative; flex: 1; height: 1px; background: var(--line); overflow: hidden; }
 .slider__progress span {

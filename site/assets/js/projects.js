@@ -1,5 +1,5 @@
 import {
-  gsap, ScrollTrigger, motion, initSmoothScroll, initPage, loadProjects, projectImg, projectUrl, place, pad, revealText, revealPage,
+  gsap, ScrollTrigger, motion, lenis, initSmoothScroll, initPage, loadProjects, projectImg, projectUrl, place, pad, revealText, revealPage,
 } from './core.js';
 
 const $ = (s, root = document) => root.querySelector(s);
@@ -60,6 +60,7 @@ function setupTabs() {
 
 renderList(true);
 setupTabs();
+setupViewer();
 revealText($('.page-title'), { start: 'top 95%' });
 initPage();
 revealPage();
@@ -88,7 +89,9 @@ function row(p, i, reveal = true) {
       <div class="slider__track">
         ${photos.map((img, n) => `
           <figure class="slider__item" style="aspect-ratio:${img.w} / ${img.h}">
-            ${projectImg(p, n, { sizes: '(min-width: 861px) 40vw, 90vw', alt: n === 0 ? p.title : '' })}
+            <button type="button" class="slider__open" data-slug="${p.slug}" data-open="${n}" aria-label="Open photo ${n + 1} of ${photos.length}, ${p.title}">
+              ${projectImg(p, n, { sizes: '(min-width: 861px) 40vw, 90vw', alt: n === 0 ? p.title : '' })}
+            </button>
           </figure>`).join('')}
       </div>
       <div class="slider__bar">
@@ -140,7 +143,11 @@ function initSlider(slider) {
   let startX = 0;
   let startLeft = 0;
   let dragging = false;
+  track.addEventListener('click', (e) => {
+    if (track.dataset.moved === '1') { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   track.addEventListener('pointerdown', (e) => {
+    track.dataset.moved = '0';
     if (e.pointerType !== 'mouse' || e.button !== 0) return;
     startX = e.clientX;
     startLeft = track.scrollLeft;
@@ -149,11 +156,62 @@ function initSlider(slider) {
   addEventListener('pointermove', (e) => {
     if (!dragging) return;
     const dx = e.clientX - startX;
-    if (Math.abs(dx) > 4) track.classList.add('is-dragging');
+    if (Math.abs(dx) > 4) { track.classList.add('is-dragging'); track.dataset.moved = '1'; }
     track.scrollLeft = startLeft - dx;
   });
   addEventListener('pointerup', () => {
     dragging = false;
     track.classList.remove('is-dragging');
+  });
+}
+
+/* ---------- Photo viewer ---------- */
+
+// Clicking a photo in any slider opens it full screen; the arrows, keys and swipes move through all of that project's photos.
+function setupViewer() {
+  const box = $('.lightbox');
+  if (!box) return;
+  const img = $('.lightbox__figure img', box);
+  const count = $('.lightbox__count', box);
+  const figure = $('.lightbox__figure', box);
+  let project = null;
+  let list = [];
+  let current = 0;
+
+  const show = (n) => {
+    current = (n + list.length) % list.length;
+    img.src = `/assets/img/projects/${project.slug}/${list[current].file}.webp`;
+    img.alt = `${project.title}, photo ${current + 1} of ${list.length}`;
+    count.textContent = `${pad(current + 1)} / ${pad(list.length)}`;
+    const next = list[(current + 1) % list.length];
+    new Image().src = `/assets/img/projects/${project.slug}/${next.file}.webp`; // preload the next one
+    if (motion) gsap.fromTo(img, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: 'power2.out' });
+  };
+
+  document.addEventListener('click', (e) => {
+    const trigger = e.target.closest('.slider__open');
+    if (!trigger) return;
+    project = projects.find((p) => p.slug === trigger.dataset.slug);
+    list = project.images; // every photo of the project, not just the ones in the slider
+    $('.lightbox__title', box).textContent = project.title;
+    show(Number(trigger.dataset.open));
+    box.showModal();
+    lenis?.stop();
+  });
+  box.addEventListener('close', () => lenis?.start());
+  $('.lightbox__close', box).addEventListener('click', () => box.close());
+  $$('[data-dir]', box).forEach((b) => b.addEventListener('click', () => show(current + Number(b.dataset.dir))));
+  box.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') show(current + 1);
+    if (e.key === 'ArrowLeft') show(current - 1);
+  });
+  figure.addEventListener('click', (e) => { if (e.target === figure) box.close(); });
+  let startX = null;
+  figure.addEventListener('pointerdown', (e) => { startX = e.clientX; });
+  figure.addEventListener('pointerup', (e) => {
+    if (startX === null) return;
+    const dx = e.clientX - startX;
+    startX = null;
+    if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
   });
 }
