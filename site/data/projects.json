@@ -1685,16 +1685,11 @@
           ]
         },
         {
-          "layout": "quote",
-          "quote": "Double height living space.",
+          "layout": "feature",
+          "align": "right",
+          "title": "Double height living space.",
           "images": [
             "03"
-          ]
-        },
-        {
-          "layout": "full",
-          "images": [
-            "06"
           ]
         },
         {
@@ -1704,6 +1699,7 @@
             "Designed to create a sense of connection, the living area balances lines, soft textures and a complementary material palette."
           ],
           "images": [
+            "06",
             "04",
             "05"
           ]
@@ -1711,6 +1707,10 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "A sculptural stair",
+          "text": [
+            "A spiral staircase anchoring the double-height space."
+          ],
           "images": [
             "07",
             "08",
@@ -1719,6 +1719,10 @@
         },
         {
           "layout": "feature",
+          "title": "Dining, framed in green",
+          "text": [
+            "Indoor planting softens stone and timber."
+          ],
           "images": [
             "12",
             "11",
@@ -1757,6 +1761,10 @@
         },
         {
           "layout": "dark",
+          "title": "A composed landscape",
+          "text": [
+            "Pool, pavilion and garden in one composition."
+          ],
           "images": [
             "20",
             "21"
