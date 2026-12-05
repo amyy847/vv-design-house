@@ -1807,11 +1807,6 @@
           "h": 1167
         },
         {
-          "file": "03",
-          "w": 1000,
-          "h": 667
-        },
-        {
           "file": "01",
           "w": 2000,
           "h": 1332
@@ -1880,12 +1875,16 @@
       "chapters": [
         {
           "layout": "full",
+          "title": "Where the journey begins",
+          "text": [
+            "An open deck framed in slender timber, set against the calm of the riverbank."
+          ],
           "images": [
             "05"
           ]
         },
         {
-          "layout": "full",
+          "layout": "quote",
           "title": "Graceful welcome",
           "text": [
             "An elegantly designed reception combines refined materials, soft lighting and balanced proportions to evoke warmth, sophistication and effortless hospitality."
@@ -1902,8 +1901,7 @@
           ],
           "images": [
             "01",
-            "02",
-            "03"
+            "02"
           ]
         },
         {
@@ -1923,6 +1921,7 @@
         },
         {
           "layout": "feature",
+          "title": "Bedrooms",
           "text": [
             "Crafted with the utmost care for comfort and style, this bedroom seamlessly blends contemporary design with a warm and inviting ambiance."
           ],
