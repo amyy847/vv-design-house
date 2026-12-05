@@ -250,11 +250,16 @@ function chapter(c, p, at, photoButton) {
     case 'grid':
       return `<section class="chapter chapter--grid wrap">${c.images.map((f) => photo(f, '(min-width: 861px) 40vw, 100vw')).join('')}</section>`;
     // A photo beside a warm panel holding a short statement.
-    case 'quote':
+    case 'quote': {
+      // A statement fills the warm panel; a block with a title and text (no quote) shows them in the same panel.
+      const panel = c.quote
+        ? `<blockquote class="chapter__quote" data-reveal><p>${c.quote}</p></blockquote>`
+        : `<div class="chapter__quote chapter__quote--text">${text}</div>`;
       return `<section class="chapter chapter--quote${flip} wrap">
         ${photo(c.images[0], '(min-width: 861px) 58vw, 100vw')}
-        <blockquote class="chapter__quote" data-reveal><p>${c.quote}</p></blockquote>
+        ${panel}
       </section>`;
+    }
     // A dark band: a small detail photo and the text, beside one large photo.
     case 'dark':
       return `<section class="chapter chapter--dark" data-header="light">
