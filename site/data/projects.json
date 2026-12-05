@@ -2984,6 +2984,10 @@
       "chapters": [
         {
           "layout": "feature",
+          "title": "A gallery-like entrance",
+          "text": [
+            "Statement art and sculptural lighting set the tone on arrival."
+          ],
           "images": [
             "02",
             "03"
@@ -3000,6 +3004,10 @@
         },
         {
           "layout": "feature",
+          "title": "Soft blues, natural light",
+          "text": [
+            "Muted teal, sheer linen and daylight."
+          ],
           "images": [
             "06",
             "07",
