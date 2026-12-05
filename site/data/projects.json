@@ -1087,6 +1087,10 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Culinary delights & memorable experiences",
+          "text": [
+            "A sophisticated dining setting with refined cuisine & elegant ambiance."
+          ],
           "images": [
             "04",
             "03",
@@ -1107,6 +1111,10 @@
         {
           "layout": "feature",
           "align": "right",
+          "title": "Restful by design",
+          "text": [
+            "Bedrooms in soft neutrals and warm timber, layered with curated art and gentle light."
+          ],
           "images": [
             "08",
             "07",
@@ -1115,6 +1123,10 @@
         },
         {
           "layout": "feature",
+          "title": "Thoughtful corners",
+          "text": [
+            "Arched niches, botanical murals and soft curves bring warmth to every corner."
+          ],
           "images": [
             "10",
             "11"
@@ -1122,6 +1134,10 @@
         },
         {
           "layout": "dark",
+          "title": "Bathing in light",
+          "text": [
+            "Freestanding tubs, glass and soft lighting create a calm, spa-like retreat."
+          ],
           "images": [
             "12",
             "13"
