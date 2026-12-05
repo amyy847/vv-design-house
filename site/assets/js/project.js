@@ -216,7 +216,7 @@ function chapter(c, p, at, photoButton) {
     }
     // One large photo, with the text and two smaller photos alongside.
     case 'feature':
-      return `<section class="chapter chapter--feature${flip} wrap">
+      return `<section class="chapter chapter--feature${flip}${c.images.length === 1 ? ' chapter--solo' : ''} wrap">
         ${photo(c.images[0], '(min-width: 861px) 60vw, 100vw')}
         <div class="feature__side">
           ${text}
