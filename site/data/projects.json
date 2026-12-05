@@ -530,16 +530,14 @@
       ],
       "chapters": [
         {
-          "layout": "feature",
+          "layout": "collage",
+          "title": "A sculpted staircase, washed in daylight",
+          "text": [
+            "Oak shelves set into soft arches."
+          ],
           "images": [
             "01",
-            "03"
-          ]
-        },
-        {
-          "layout": "feature",
-          "align": "right",
-          "images": [
+            "03",
             "06",
             "05",
             "04"
@@ -556,7 +554,9 @@
           ]
         },
         {
-          "layout": "full",
+          "layout": "feature",
+          "align": "right",
+          "title": "Soft light. Honest materials.",
           "images": [
             "08"
           ]
@@ -570,8 +570,11 @@
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
+          "text": [
+            "Timber beams and layered neutrals."
+          ],
           "images": [
             "11",
             "12"
@@ -587,12 +590,18 @@
         },
         {
           "layout": "full",
+          "title": "A quiet balance of texture, light and proportion",
           "images": [
             "13"
           ]
         },
         {
-          "layout": "grid",
+          "layout": "collage",
+          "align": "right",
+          "title": "Crafted details",
+          "text": [
+            "Carved timber, handmade ceramics and natural grain."
+          ],
           "images": [
             "17",
             "18",
@@ -601,8 +610,10 @@
           ]
         },
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "collage",
+          "text": [
+            "Soft curves, carried into the bathroom."
+          ],
           "images": [
             "21",
             "20"
@@ -610,6 +621,7 @@
         },
         {
           "layout": "collage",
+          "align": "right",
           "title": "A bedroom suite with its own vanity",
           "images": [
             "24",
@@ -617,33 +629,28 @@
           ]
         },
         {
-          "layout": "feature",
-          "align": "right",
+          "layout": "collage",
+          "text": [
+            "Sage linen, woven cane, warm oak."
+          ],
           "images": [
             "22",
             "25",
-            "26"
-          ]
-        },
-        {
-          "layout": "feature",
-          "images": [
+            "26",
             "28",
             "27"
           ]
         },
         {
-          "layout": "feature",
+          "layout": "collage",
           "align": "right",
+          "title": "Contrasting tiles",
+          "text": [
+            "Timber and glass, in quiet balance."
+          ],
           "images": [
             "29",
-            "30"
-          ]
-        },
-        {
-          "layout": "feature",
-          "title": "Contrasting tiles",
-          "images": [
+            "30",
             "32",
             "31",
             "33"
@@ -651,7 +658,6 @@
         },
         {
           "layout": "collage",
-          "align": "right",
           "title": "A softer perspective",
           "text": [
             "A headboard framed by rich wood panelling and muted sage accents."
@@ -663,6 +669,7 @@
         },
         {
           "layout": "collage",
+          "align": "right",
           "title": "Designed for shared stays",
           "images": [
             "36",
@@ -672,7 +679,7 @@
           ]
         },
         {
-          "layout": "full",
+          "layout": "feature",
           "title": "Deep blue tiles",
           "images": [
             "40"
@@ -680,6 +687,9 @@
         },
         {
           "layout": "full",
+          "text": [
+            "Shade, greenery and soft pink tones."
+          ],
           "images": [
             "41"
           ]
